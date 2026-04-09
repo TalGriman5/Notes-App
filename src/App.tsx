@@ -1,10 +1,11 @@
 import './App.css'
 
 interface Note {
-  id: string;
+  id: number;
   title: string;
   author: string;
   content: string;
+  author_email: string;
 }
 
 function App() {
