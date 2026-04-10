@@ -11,19 +11,31 @@ interface Note {
   author_email?: string;
 }
 
+const POSTS_PER_PAGE = 10;
+
 function App() {
   const [notes, setNotes] = useState<Note[]>([]);
   const [currentPage, setCurrentPage] = useState<number>(1);
+  const [totalPages, setTotalPages] = useState<number>(1);
 
   useEffect(() => {
-    axios.get('http://localhost:3001/notes')
+    axios.get('http://localhost:3001/notes', {
+      params: {
+        _page: currentPage,
+        _limit: POSTS_PER_PAGE 
+      }
+    })
       .then(response => {
         setNotes(response.data); 
+        const totalItems = response.headers['x-total-count'];
+        if (totalItems) {
+          setTotalPages(Math.ceil(Number(totalItems) / POSTS_PER_PAGE));
+        }
       })
       .catch(error => {
         console.error("Encountered an error:", error);
       });
-  }, []); 
+  }, [currentPage]); 
 
   return (
     <>
@@ -38,7 +50,7 @@ function App() {
       ))}
       <Pagination 
         currentPage={currentPage} 
-        totalPages={12} 
+        totalPages={totalPages} 
         onPageChange={(newPage) => setCurrentPage(newPage)} 
       />
     </>
