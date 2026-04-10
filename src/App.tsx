@@ -1,7 +1,7 @@
-import { useState, useEffect } from 'react';
 import axios from 'axios';
+import { useEffect, useState } from 'react';
 import './App.css';
-
+import Pagination from './components/Pagination';
 
 interface Note {
   id: number;
@@ -13,6 +13,7 @@ interface Note {
 
 function App() {
   const [notes, setNotes] = useState<Note[]>([]);
+  const [currentPage, setCurrentPage] = useState<number>(1);
 
   useEffect(() => {
     axios.get('http://localhost:3001/notes')
@@ -35,6 +36,11 @@ function App() {
           {note.content}
         </div>
       ))}
+      <Pagination 
+        currentPage={currentPage} 
+        totalPages={12} 
+        onPageChange={(newPage) => setCurrentPage(newPage)} 
+      />
     </>
   );
 }
