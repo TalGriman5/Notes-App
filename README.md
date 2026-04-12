@@ -1,41 +1,49 @@
-Notes App 📝
+# Notes App 📝
+
 This is a React application built for the Web Development course assignment.
 It allows users to view and manage notes.
 
-Technologies Used
-React
+## Technologies Used
+* React
+* TypeScript
+* Vite
+* JSON Server (for backend mockup)
 
-TypeScript
+## How to Run the Project
 
-Vite
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
 
-JSON Server (for backend mockup)
+3. Start the JSON server (backend):
+   ```bash
+   npx json-server --port 3001 --watch ./data/notes.json
 
-How to Run the Project
-Clone the repository
+4. Start the React development server:
+   ```bash
+   npm run dev
 
-Install dependencies:
-
-npm install
-Start the JSON server (backend):
-
-npx json-server --port 3001 --watch ./data/notes.json
-Start the React development server:
-
-npm run dev
-🧪 Running End-to-End Tests (Playwright)
+## 🧪 Running End-to-End Tests (Playwright)
 To run the automated tests, make sure your local development environment is fully up and running first. You will need 3 separate terminals.
 
 1. Terminal 1 - Start the Backend Server:
+   ```bash
+   npx json-server --port 3001 --watch ./data/notes.json
 
-npx json-server --port 3001 --watch ./data/notes.json
-2. Terminal 2 - Start the Frontend App:
+3. Terminal 2 - Start the Frontend App:
+   ```bash
+   npm run dev
 
-npm run dev
-3. Terminal 3 - Run the Playwright Tests:
+5. Terminal 3 - Run the Playwright Tests:
 Once the app is running (usually on http://localhost:5173), run the tests specific to this project:
+   ```bash
+   npx playwright test tests/
 
-npx playwright test tests/
-(Optional) If you want to watch the tests execute visually in the browser, run:
+ (Optional) If you want to watch the tests execute visually in the browser, run:
+   ```bash
+   npx playwright test tests/ --ui
 
-npx playwright test tests/ --ui
+
+
+
