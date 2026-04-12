@@ -13,29 +13,35 @@ It allows users to view and manage notes.
 
 1. Clone the repository
 2. Install dependencies:
-   ```bash
+
    npm install
 Start the JSON server (backend):
 
-Bash
 npx json-server --port 3001 --watch ./data/notes.json
 Start the React development server:
 
-Bash
 npm run dev
 
 ### 🧪 Running End-to-End Tests (Playwright)
 
-This project includes automated E2E tests written with Playwright.
+To run the automated tests, make sure your local development environment is fully up and running first. You will need 3 separate terminals.
 
-To run the tests in the terminal without opening a browser (Headless mode):
+**1. Terminal 1 - Start the Backend Server:**
 ```bash
-npx playwright test
-To run the tests and watch them execute in the browser (UI mode):
+npx json-server --port 3001 --watch ./data/notes.json
 
-Bash
-npx playwright test --ui
-(Optional) To view the generated HTML test report:
+**2. Terminal 2 - Start the Frontend App:**
+npm run dev
 
-Bash
-npx playwright show-report
+**3.Terminal 3 - Run the Playwright Tests:**
+
+Once the app is running (usually on http://localhost:5173), run the tests specific to this project:
+
+npx playwright test tests/
+
+(Optional) If you want to watch the tests execute visually in the browser, run:
+npx playwright test tests/ --ui
+
+
+
+
