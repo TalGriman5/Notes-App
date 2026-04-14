@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 package-lock.json
 data/notes.json
+tmp_submission_check/
+test-results/
