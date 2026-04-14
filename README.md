@@ -1,73 +1,49 @@
-# React + TypeScript + Vite
+# Notes App 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React application built for the Web Development course assignment.
+It allows users to view and manage notes.
 
-Currently, two official plugins are available:
+## Technologies Used
+* React
+* TypeScript
+* Vite
+* JSON Server (for backend mockup)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How to Run the Project
 
-## React Compiler
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Start the JSON server (backend):
+   ```bash
+   npx json-server --port 3001 --watch ./data/notes.json
 
-## Expanding the ESLint configuration
+4. Start the React development server:
+   ```bash
+   npm run dev
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🧪 Running End-to-End Tests (Playwright)
+To run the automated tests, make sure your local development environment is fully up and running first. You will need 3 separate terminals.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. Terminal 1 - Start the Backend Server:
+   ```bash
+   npx json-server --port 3001 --watch ./data/notes.json
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3. Terminal 2 - Start the Frontend App:
+   ```bash
+   npm run dev
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+5. Terminal 3 - Run the Playwright Tests:
+Once the app is running (usually on http://localhost:5173), run the tests specific to this project:
+   ```bash
+   npx playwright test tests/
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+ (Optional) If you want to watch the tests execute visually in the browser, run:
+   ```bash
+   npx playwright test tests/ --ui
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+
+
