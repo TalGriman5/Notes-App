@@ -1,0 +1,424 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Tennis Balls Were Originally White",
+      "content": "They were switched to optic yellow in 1972 after research showed viewers could see them more clearly on color TVs.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 2,
+      "title": "A Golf Ball Has Exactly 336 Dimples",
+      "content": "Though the number varies, most modern golf balls have between 300 and 500 dimples, designed to reduce drag and increase lift.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 3,
+      "title": "Basketball Was Invented With a Peach Basket",
+      "content": "James Naismith nailed a peach basket to a gym wall in Springfield, Massachusetts, in 1891. Someone had to climb a ladder to retrieve the ball each time.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 4,
+      "title": "The Olympics Once Had Art Competitions",
+      "content": "From 1912 to 1948, medals were awarded for painting, sculpture, music, and architecture. About 150 medals were handed out.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 5,
+      "title": "Michael Jordan Was Cut From His High School Team",
+      "content": "As a sophomore, he was deemed not tall enough for varsity. He used the rejection as motivation for his Hall of Fame career.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 6,
+      "title": "The Stanley Cup Has Been Left at a Strip Club",
+      "content": "Players and teams spend a day with the Cup each summer. It has been used as a bowl, left in a swimming pool, and once ended up in a Manhattan strip club.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 7,
+      "title": "Usain Bolt's Top Speed Was 27.8 MPH",
+      "content": "During his 100m world record run in Berlin 2009, Bolt briefly hit 27.78 mph — the fastest speed ever recorded by a human sprinter.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 8,
+      "title": "Baseball's Seventh-Inning Stretch Started With Taft",
+      "content": "According to legend, President Taft stood up to stretch during a 1910 Washington Senators game — and the crowd rose with him.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 9,
+      "title": "Cricket Test Matches Can Last Five Days",
+      "content": "And even then, they can end in a draw. Test cricket is the longest format of any major professional team sport.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 10,
+      "title": "Sumo Wrestlers Eat 20,000 Calories a Day",
+      "content": "Their traditional 'chanko-nabe' stew and massive meals are designed for weight gain. Many eat only twice a day, with naps after.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 11,
+      "title": "The Fastest Tennis Serve Was 263 KM/H",
+      "content": "Australian Sam Groth set the record in 2012. It's faster than many Formula 1 cars accelerate.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 12,
+      "title": "Tiger Woods Was on TV at Age 2",
+      "content": "He putted with Bob Hope on The Mike Douglas Show in 1978. By age 5, he'd appeared on That's Incredible.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 13,
+      "title": "A Marathon Is 26.2 Miles Because of the Royal Family",
+      "content": "The original distance was 25 miles. In the 1908 London Olympics, the course was extended so the race could start at Windsor Castle and end at the royal box.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 14,
+      "title": "The Longest Boxing Match Lasted 110 Rounds",
+      "content": "Andy Bowen vs. Jack Burke in 1893 went 7 hours and 19 minutes before being called a draw from exhaustion.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 15,
+      "title": "The FIFA World Cup Trophy Is Solid Gold",
+      "content": "Made of 18-karat gold, it weighs 6.1 kg. It can't be won permanently — winners keep a gold-plated replica instead.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 16,
+      "title": "The First Olympic 'Gold' Medal Was Silver",
+      "content": "At the 1896 Athens Olympics, first place got silver; second got bronze. Gold medals started in 1904.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 17,
+      "title": "Wayne Gretzky's 1985-86 Season Is Untouchable",
+      "content": "He scored 215 points in one season — a record that may never be broken. Second place that year had 141.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 18,
+      "title": "F1 Drivers Can Lose 4 KG Per Race",
+      "content": "High cockpit temperatures and G-forces mean drivers sweat off up to 4 kilograms of water weight in a single 90-minute race.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 19,
+      "title": "Bowling Is 5,000 Years Old",
+      "content": "Balls and pins found in Egyptian tombs date to 3200 BC. Modern ten-pin bowling evolved in the 19th century US.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 20,
+      "title": "Pelé Scored 1,279 Career Goals",
+      "content": "In 1,363 games, averaging nearly a goal per match. FIFA officially recognizes him as one of the greatest players of all time.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 21,
+      "title": "The Tour de France Is About 3,500 KM Long",
+      "content": "Over 21 stages in 23 days, riders climb mountains, sprint across plains, and descend at speeds over 100 km/h.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 22,
+      "title": "Surfing Is Over 3,000 Years Old",
+      "content": "Polynesians have been riding waves since around 1000 BC. Captain Cook's crew documented Hawaiian surfing in 1778.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 23,
+      "title": "Skateboarding Became Olympic in 2020",
+      "content": "Japan swept the first Olympic skateboarding medals at its home Tokyo Games (delayed to 2021 due to COVID).",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 24,
+      "title": "The Boston Marathon Started in 1897",
+      "content": "It's the world's oldest annual marathon, inspired by the new Olympic marathon from the previous year.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 25,
+      "title": "NHL Pucks Are Frozen Before Games",
+      "content": "Freezing reduces bouncing and makes the puck slide more predictably on ice. Each game goes through 40+ pucks.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 26,
+      "title": "The Super Bowl Uses 72 Footballs",
+      "content": "Each game uses 54 for practice and 18 for the actual game. Backup sets are always nearby.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 27,
+      "title": "Rugby Was Born When Someone Picked Up a Soccer Ball",
+      "content": "In 1823, at Rugby School in England, student William Webb Ellis allegedly picked up the ball and ran with it — inventing the sport.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 28,
+      "title": "The Heisman Trophy Weighs 25 Pounds",
+      "content": "The iconic college football trophy stands 13.5 inches tall and weighs about 11 kg of bronze.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 29,
+      "title": "LeBron James Never Played College Basketball",
+      "content": "He went directly from high school to the NBA in 2003, becoming the top overall pick at age 18.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 30,
+      "title": "Wimbledon Grass Is Cut to 8 MM",
+      "content": "Precisely 8 millimeters. The All England Club has a specific grass species ('perennial ryegrass') grown for the tournament.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 31,
+      "title": "Curling Stones Come From One Scottish Island",
+      "content": "Nearly all Olympic curling stones are made from granite quarried on Ailsa Craig, a tiny volcanic island off Scotland's west coast.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 32,
+      "title": "Baseball Umpires Once Wore Top Hats",
+      "content": "In the mid-1800s, umpires wore formal top hats and tails as a sign of authority and dignity.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 33,
+      "title": "Muhammad Ali Was Cassius Clay",
+      "content": "He changed his name after converting to Islam in 1964, rejecting what he called his 'slave name'.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 34,
+      "title": "Badminton Shuttlecocks Can Fly 400+ KM/H",
+      "content": "They're the fastest moving objects in any racquet sport — though they decelerate rapidly due to their feather design.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 35,
+      "title": "The Youngest Olympic Gold Medalist Was 10",
+      "content": "An unidentified French boy coxed a Dutch rowing pair to victory in 1900. His identity was never recorded.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 36,
+      "title": "The First Wimbledon Had 22 Players",
+      "content": "In 1877, only men competed. The winner received a silver challenge cup worth 25 guineas.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 37,
+      "title": "NASCAR Drivers Lose 5–10 Pounds Per Race",
+      "content": "Cockpit temperatures exceed 120°F, and drivers can't drink much water during races. Hydration is managed carefully.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 38,
+      "title": "Olympic Medals Are Mostly Silver",
+      "content": "Gold medals are gold-plated silver. They must contain at least 6 grams of pure gold — but the rest is silver.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 39,
+      "title": "Pickleball Is America's Fastest-Growing Sport",
+      "content": "Invented in 1965 on Bainbridge Island, it now has over 36 million US players and dedicated pro tournaments.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 40,
+      "title": "Rhythmic Gymnastics Ribbons Are 6 Meters Long",
+      "content": "Plus a 1-meter stick. Competitors can lose points if the ribbon knots or touches the floor.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 41,
+      "title": "The Oldest Sports Ball Is 4,500 Years Old",
+      "content": "A handball made of linen and hair, discovered in an Egyptian tomb, dates to around 2500 BC.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 42,
+      "title": "Yellow and Red Cards Came in 1970",
+      "content": "Introduced by English referee Ken Aston at the World Cup. Until then, referees just yelled at players.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 43,
+      "title": "The Fastest Soccer Goal Was 2.4 Seconds",
+      "content": "Nawaf Al-Abed scored it in 2009 — though unofficial. Officially recognized records hover around 2.8–3 seconds.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 44,
+      "title": "Cristiano Ronaldo Can Out-Jump NBA Stars",
+      "content": "His vertical leap has been measured at 78 cm (30.7 inches) — higher than the average NBA player.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 45,
+      "title": "Golf Was Banned in Scotland in 1457",
+      "content": "King James II banned it because too many men were skipping archery practice — and Scotland needed its archers.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 46,
+      "title": "The NFL Started With 14 Teams in 1920",
+      "content": "It was then called the American Professional Football Association and featured teams like the Akron Pros and Canton Bulldogs.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 47,
+      "title": "Brazil Has 5 World Cup Wins",
+      "content": "More than any other country. They also hold the record for most consecutive tournament appearances.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 48,
+      "title": "The Olympic Flame Is Lit in Greece",
+      "content": "Months before each Games, the torch is lit from the Sun using a parabolic mirror at the ruins of ancient Olympia.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 49,
+      "title": "The Stanley Cup Has Its Own Bodyguard",
+      "content": "The 'Keeper of the Cup' accompanies the trophy everywhere it goes — and has escorted it to over 30 countries.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 50,
+      "title": "Cricket's Longest Match Lasted 9 Days",
+      "content": "A 1939 'timeless test' between England and South Africa was abandoned so England could catch their ship home.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 51,
+      "title": "The First Female Olympian Competed in 1900",
+      "content": "Hélène de Pourtalès sailed for Switzerland and became the first woman to win Olympic gold.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 52,
+      "title": "Michael Phelps Has 28 Olympic Medals",
+      "content": "More than any athlete in history — 23 of them gold. He retired in 2016 after five Games.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 53,
+      "title": "Babe Ruth Started as a Pitcher",
+      "content": "Before becoming baseball's greatest hitter, Ruth was one of the best left-handed pitchers in the American League.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 54,
+      "title": "The Shortest Tennis Match Was 20 Minutes",
+      "content": "In 1969, Susan Tutt beat Marion Bandy 6-0, 6-0 in the fastest women's singles match at Wimbledon.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 55,
+      "title": "Formula 1 Tires Last Just 120 KM",
+      "content": "They're designed to last one race stint at most before degrading — a trade-off for maximum grip.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 56,
+      "title": "Ski Jumping Began in Norway in 1860",
+      "content": "Sondre Norheim is credited as the father of modern skiing — and the first man to ski-jump a measured distance.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 57,
+      "title": "The World's Highest Golf Course Is in Bolivia",
+      "content": "La Paz Golf Club sits at 10,800 feet (3,300 m) elevation. Balls fly noticeably farther in the thin air.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 58,
+      "title": "The First Soccer Ball Was Made of Leather and Pig Bladder",
+      "content": "Inflated pig bladders wrapped in leather panels were the standard until vulcanized rubber took over in the late 1800s.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 59,
+      "title": "Ice Skating Was Invented for Transport",
+      "content": "Skates made from animal bones were used in Finland 5,000 years ago to cross frozen lakes quickly.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    },
+    {
+      "id": 60,
+      "title": "Chess Is an Official Olympic-Recognized Sport",
+      "content": "Though not in the Summer Games, the International Chess Federation is recognized by the IOC, and chess is played in the Asian Games.",
+      "author": "Play by Play",
+      "author_email": "sports@funfacts.dev"
+    }
+  ]
+}

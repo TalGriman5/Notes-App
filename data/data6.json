@@ -1,0 +1,515 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Bananas Are Radioactive",
+      "content": "Bananas contain potassium-40, a naturally radioactive isotope. The 'banana equivalent dose' is a real unit used to compare radiation exposure.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 2,
+      "title": "DNA Can Survive a Million Years",
+      "content": "Under the right conditions (cold, dry, stable), DNA fragments can persist for over a million years — enabling ancient DNA studies on mammoths.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 3,
+      "title": "The Human Body Has Enough Carbon for 900 Pencils",
+      "content": "Plus enough iron for a small nail, enough phosphorus for 2,200 match heads, and enough water for a ten-gallon tank.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 4,
+      "title": "Lightning Is Hotter Than the Sun's Surface",
+      "content": "A lightning bolt reaches about 30,000°C — roughly five times hotter than the surface of the Sun (5,500°C).",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 5,
+      "title": "Glass Is Not a Slow-Flowing Liquid",
+      "content": "The myth that old windows are thicker at the bottom because glass flows is false. It's an amorphous solid that doesn't flow at room temperature.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 6,
+      "title": "Sharks Are Older Than Trees",
+      "content": "Sharks have existed for about 400 million years. Trees appeared around 350 million years ago.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 7,
+      "title": "Mount Everest Grows 4 MM Per Year",
+      "content": "Plate tectonics push the Indian subcontinent into Asia, slowly raising the Himalayas. Erosion counteracts this, but the net growth is upward.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 8,
+      "title": "Humans Can Detect Over a Trillion Smells",
+      "content": "A 2014 study at Rockefeller University revised the old estimate of 10,000 smells upward dramatically.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 9,
+      "title": "Hot Water Can Freeze Faster Than Cold Water",
+      "content": "The Mpemba effect is real but not fully understood. Under certain conditions, hotter water freezes before cooler water.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 10,
+      "title": "Gold Is Made in Neutron Star Collisions",
+      "content": "Heavy elements like gold and platinum are forged in the extreme conditions of neutron star mergers, then scattered across the galaxy.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 11,
+      "title": "The Sahara Used to Be Green",
+      "content": "As recently as 6,000 years ago, the Sahara was a lush grassland with rivers, lakes, and giraffes. Cave paintings show swimmers where there's now only sand.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 12,
+      "title": "Your Stomach Lining Renews Every Few Days",
+      "content": "Stomach acid is so corrosive that the lining replaces itself every 3–4 days. Otherwise, the stomach would digest itself.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 13,
+      "title": "Sunlight Takes 8 Minutes to Reach Earth",
+      "content": "Light travels at 300,000 km/s. The Sun is 150 million km away, so the sunlight warming your skin left the Sun over 8 minutes ago.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 14,
+      "title": "Humans Share 60% of DNA With Bananas",
+      "content": "Most DNA codes for basic cellular functions shared across all life. We share about 98.8% with chimps and 84% with dogs.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 15,
+      "title": "Absolute Zero Is -273.15°C",
+      "content": "At this temperature, molecular motion nearly stops. It's unreachable in practice — but scientists have gotten within a billionth of a degree.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 16,
+      "title": "The Observable Universe Is 93 Billion Light-Years Wide",
+      "content": "Despite being 13.8 billion years old, space itself has expanded faster than light, making the observable universe much larger than its age suggests.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 17,
+      "title": "A Cloud Can Weigh Over a Million Pounds",
+      "content": "The average cumulus cloud holds about 500,000 kg of water — roughly 100 elephants worth.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 18,
+      "title": "Every Atom in You Was Forged in a Star",
+      "content": "All elements heavier than hydrogen and helium came from nuclear fusion inside stars — which then exploded and seeded the galaxy.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 19,
+      "title": "Bones Are Stronger Than Steel (Pound for Pound)",
+      "content": "Bone can withstand around 170 MPa of compression — stronger than mild steel by weight — while being flexible and self-repairing.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 20,
+      "title": "Your Taste Buds Regenerate Every 10 Days",
+      "content": "Which is why you recover taste after burning your tongue — the cells are constantly replaced.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 21,
+      "title": "The Amazon Produces 20% of Earth's Oxygen",
+      "content": "Actually, this figure is disputed. Most Amazon oxygen is consumed by its own ecosystem, but ocean phytoplankton produce about 50% of global oxygen.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 22,
+      "title": "Antarctica Is the Largest Desert on Earth",
+      "content": "A desert is defined by low precipitation, not temperature. Antarctica receives less rainfall than the Sahara.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 23,
+      "title": "The Human Brain Uses 20% of the Body's Energy",
+      "content": "Despite being only 2% of body mass, the brain is metabolically expensive — consuming about 300 calories a day at rest.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 24,
+      "title": "The Longest-Living Tree Is Over 5,000 Years Old",
+      "content": "A bristlecone pine named 'Methuselah' in California is believed to be about 5,072 years old.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 25,
+      "title": "Octopuses Are Colorblind but Change Color",
+      "content": "They see in black and white but can sense color through photoreceptors in their skin — and mimic their surroundings perfectly.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 26,
+      "title": "Dolphins Are Self-Aware",
+      "content": "They pass the mirror self-recognition test at a younger age than humans do. Only a handful of species have this ability.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 27,
+      "title": "A Pure Diamond Is Invisible to Infrared Light",
+      "content": "Diamonds are transparent across most of the electromagnetic spectrum, including infrared — which is why they're used in specialized optics.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 28,
+      "title": "Planck Length Is the Smallest Meaningful Distance",
+      "content": "At 1.6 × 10⁻³⁵ meters, it's the shortest distance that makes sense in known physics. Below this, spacetime itself becomes 'foamy'.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 29,
+      "title": "Goosebumps Are Evolutionary Leftovers",
+      "content": "They once made our fur stand up to trap heat or look larger to predators. We still have the muscles — just no fur to raise.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 30,
+      "title": "The Smell of Rain Has a Name",
+      "content": "It's called 'petrichor'. The earthy smell after rain comes from geosmin, a compound produced by soil bacteria called actinomycetes.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 31,
+      "title": "Humans Emit a Faint Glow",
+      "content": "Our bodies produce low levels of visible light — about 1,000 times dimmer than our eyes can detect. It varies with the time of day.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 32,
+      "title": "The Sun Loses 4 Million Tons of Mass Per Second",
+      "content": "Via nuclear fusion, the Sun converts hydrogen to helium, losing mass that becomes energy — including the sunlight reaching Earth.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 33,
+      "title": "GPS Must Correct for Relativity",
+      "content": "GPS satellites experience less gravity than the surface, so time runs 38 microseconds faster per day for them. Without correction, GPS would drift by 11 km per day.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 34,
+      "title": "Einstein Called Quantum Entanglement 'Spooky'",
+      "content": "He was deeply uncomfortable with entanglement — particles that affect each other instantly across any distance. Experiments have since confirmed it's real.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 35,
+      "title": "Methane on Mars May Mean Life",
+      "content": "NASA rovers have detected seasonal methane plumes in Mars's atmosphere. Methane is typically produced by biological activity on Earth.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 36,
+      "title": "The Human Body Makes 25 Million New Cells Every Second",
+      "content": "Blood cells, skin cells, and gut lining are constantly regenerating. You replace most of your body's cells within 7–10 years.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 37,
+      "title": "Electricity Travels at 2/3 the Speed of Light",
+      "content": "Not electrons themselves (those drift slowly), but the electromagnetic wave that pushes them through the wire.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 38,
+      "title": "Fleas Can Jump 150 Times Their Body Length",
+      "content": "They store elastic energy in a protein called resilin, which snaps their legs like springs.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 39,
+      "title": "Mars Has the Largest Volcano in the Solar System",
+      "content": "Olympus Mons is 22 km tall and 600 km wide — nearly three times the height of Everest.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 40,
+      "title": "Pluto Hasn't Completed One Orbit Since Discovery",
+      "content": "Pluto takes 248 Earth years to orbit the Sun. It was discovered in 1930, so won't finish its first post-discovery lap until 2178.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 41,
+      "title": "Black Holes Evaporate Slowly",
+      "content": "Through 'Hawking radiation,' black holes leak particles over immense timescales. A stellar black hole takes about 10⁶⁷ years to evaporate.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 42,
+      "title": "Neptune Was Predicted by Math Before It Was Seen",
+      "content": "Irregularities in Uranus's orbit led astronomers to calculate Neptune's position in 1846 — and they found it within a degree of the prediction.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 43,
+      "title": "Mercury Has Ice at Its Poles",
+      "content": "Despite being closest to the Sun, Mercury's poles have permanently shadowed craters cold enough to hold water ice.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 44,
+      "title": "The Mariana Trench Is 11 KM Deep",
+      "content": "Its deepest point, the Challenger Deep, is deeper than Mount Everest is tall. Only a handful of humans have reached it.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 45,
+      "title": "Tardigrades Can Survive Outer Space",
+      "content": "They can endure vacuum, radiation, boiling, freezing, and dehydration by entering a state called cryptobiosis.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 46,
+      "title": "Freshly Cut Grass Smells Like a Cry for Help",
+      "content": "The scent is from green leaf volatiles released by damaged plant cells — effectively a chemical distress signal.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 47,
+      "title": "Your DNA Could Reach the Sun and Back 600 Times",
+      "content": "If unrolled, the DNA in all your cells would stretch about 180 billion kilometers. The Sun is 150 million km away.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 48,
+      "title": "Earth's Core Is as Hot as the Sun's Surface",
+      "content": "About 5,400°C (9,800°F), due to residual heat from Earth's formation, radioactive decay, and core solidification.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 49,
+      "title": "Seahorse Dads Give Birth",
+      "content": "Males carry eggs in a pouch and release hatched young. They're the only species where males undergo full pregnancy.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 50,
+      "title": "The Fibonacci Sequence Appears Throughout Nature",
+      "content": "Sunflower seeds, pinecones, nautilus shells, and flower petals all exhibit Fibonacci patterns — a consequence of efficient packing and growth.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 51,
+      "title": "Your Fingernails Grow Faster on Your Dominant Hand",
+      "content": "More use increases blood flow, which speeds up growth. Nails also grow faster in summer.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 52,
+      "title": "Earth's Magnetic Field Flips Periodically",
+      "content": "On average, the field reverses every few hundred thousand years. The last full reversal was 780,000 years ago.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 53,
+      "title": "Birds Are Dinosaurs",
+      "content": "Modern birds are descendants of theropod dinosaurs. Chickens and T. rex share a common ancestor.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 54,
+      "title": "Water Is Weirder Than You Think",
+      "content": "It's one of the few substances that expands when it freezes, has unusually high surface tension, and can dissolve more substances than any other liquid.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 55,
+      "title": "A Liter of Your Blood Has 5 Trillion Red Blood Cells",
+      "content": "They live about 120 days before being recycled by the spleen. Your body makes 2.4 million new ones every second.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 56,
+      "title": "The Human Eye Can Detect a Single Photon",
+      "content": "In dark-adapted conditions, the retina can register individual photons hitting it. The brain, however, filters most of them out.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 57,
+      "title": "Sound Travels 4x Faster in Water Than Air",
+      "content": "That's why whales can communicate over hundreds of kilometers — sound waves carry much further underwater.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 58,
+      "title": "Plants Can Hear Water",
+      "content": "Studies show some plants orient their roots toward the sound of flowing water, even in dry soil.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 59,
+      "title": "The Moon Is Moving Away From Earth",
+      "content": "About 3.8 cm per year. Tidal friction transfers energy to the Moon's orbit, pushing it slowly outward.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 60,
+      "title": "A Tomato Has More Genes Than You",
+      "content": "Tomatoes have around 31,000 genes; humans have about 20,000. Complexity doesn't correlate with gene count.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 61,
+      "title": "There's a Supervolcano Under Yellowstone",
+      "content": "The Yellowstone Caldera has erupted catastrophically three times in the last 2 million years. It's not overdue — but it's capable.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 62,
+      "title": "Helium Was Discovered on the Sun Before Earth",
+      "content": "In 1868, astronomers identified a yellow line in the Sun's spectrum that didn't match any known element. It took 27 years to find helium on Earth.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 63,
+      "title": "You're Slightly Taller in the Morning",
+      "content": "Spinal discs compress throughout the day. You can be 1–2 cm taller when you wake up than at bedtime.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 64,
+      "title": "The Earth Is Not a Perfect Sphere",
+      "content": "It's an 'oblate spheroid' — slightly squashed at the poles and bulging at the equator due to its rotation.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 65,
+      "title": "Rainbows Are Full Circles",
+      "content": "From an airplane, you can see a complete circular rainbow. On the ground, the horizon cuts off the lower half.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 66,
+      "title": "A Single Neuron Can Have 10,000 Connections",
+      "content": "The human brain contains about 86 billion neurons, each with thousands of synaptic connections — forming trillions of connections total.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 67,
+      "title": "Honey Bees Can Recognize Human Faces",
+      "content": "Experiments show bees can learn to distinguish between human faces using a kind of configural processing — similar to how we recognize faces.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 68,
+      "title": "Humans Are Bioluminescent — Barely",
+      "content": "Our skin emits tiny amounts of visible light from metabolic reactions. It's 1,000 times weaker than what the eye can perceive.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 69,
+      "title": "Venus Rains Sulfuric Acid",
+      "content": "Clouds of sulfuric acid droplets swirl above Venus at 360 km/h. The acid evaporates before reaching the surface due to heat.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 70,
+      "title": "Saturn Has Hexagonal Storm Clouds",
+      "content": "A persistent hexagon-shaped jet stream swirls at Saturn's north pole — roughly twice Earth's width. Scientists still don't fully understand why.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 71,
+      "title": "There's a Gas Cloud That Tastes Like Raspberries",
+      "content": "A cloud of ethyl formate near the center of the Milky Way gives off a raspberry-rum flavor — and also smells that way.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 72,
+      "title": "You Have Stardust in Your Bones",
+      "content": "Calcium in your bones, iron in your blood, and carbon in your DNA were all forged in stars billions of years ago.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    },
+    {
+      "id": 73,
+      "title": "Cockroaches Can Live Weeks Without a Head",
+      "content": "A decapitated cockroach can survive up to a month, breathing through spiracles along its body. It eventually dies of thirst.",
+      "author": "Lab Notes",
+      "author_email": "science@funfacts.dev"
+    }
+  ]
+}

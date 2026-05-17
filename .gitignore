@@ -26,3 +26,22 @@ package-lock.json
 data/notes.json
 tmp_submission_check/
 test-results/
+
+# dependencies
+**/node_modules
+
+# local env files
+.env
+backend/.env
+
+# IDE and Logs
+.vscode/
+backend/log.txt
+
+# Package locks
+backend/package-lock.json
+frontend/package-lock.json
+
+# Build output
+dist/
+build/
