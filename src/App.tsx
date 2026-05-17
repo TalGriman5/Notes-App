@@ -1,57 +1,95 @@
-import axios from 'axios';
-import { useEffect, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
+import { createNote, fetchNotes } from './api/notesApi';
 import './App.css';
+import NoteItem from './components/NoteItem';
 import Pagination from './components/Pagination';
-
-interface Note {
-  id: number;
-  title: string;
-  author: string;
-  content: string;
-  author_email?: string;
-}
+import { NoteContext } from './context/NoteContext';
 
 const POSTS_PER_PAGE = 10;
 
 function App() {
-  const [notes, setNotes] = useState<Note[]>([]);
-  const [currentPage, setCurrentPage] = useState<number>(1);
-  const [totalPages, setTotalPages] = useState<number>(1);
+  const { state, dispatch } = useContext(NoteContext);
+  const { notes, currentPage, totalPages } = state;
 
+  // 1. Notification State (Starts exactly as required)
+  const [notification, setNotification] = useState('Notification area');
+
+  // 2. Add Note States
+  const [isAdding, setIsAdding] = useState(false);
+  const [newNoteContent, setNewNoteContent] = useState('');
+
+  // Fetch notes when page changes
   useEffect(() => {
-    axios.get('http://localhost:3001/notes', {
-      params: {
-        _page: currentPage,
-        _limit: POSTS_PER_PAGE 
-      }
-    })
-      .then(response => {
-        setNotes(response.data); 
-        const totalItems = response.headers['x-total-count'];
-        if (totalItems) {
-          setTotalPages(Math.ceil(Number(totalItems) / POSTS_PER_PAGE));
+    fetchNotes(currentPage)
+      .then(({ notes, totalCount }) => {
+        dispatch({ type: 'SET_NOTES', payload: notes });
+        if (totalCount) {
+          const calculatedTotalPages = Math.ceil(Number(totalCount) / POSTS_PER_PAGE);
+          dispatch({ type: 'SET_TOTAL_PAGES', payload: calculatedTotalPages });
         }
       })
       .catch(error => {
         console.error("Encountered an error:", error);
       });
-  }, [currentPage]); 
+  }, [currentPage, dispatch]);
+
+  const handlePageChange = (newPage: number) => {
+    dispatch({ type: 'SET_CURRENT_PAGE', payload: newPage });
+  };
+
+  // Add Note Handlers
+  const handleSaveNewNote = async () => {
+    if (!newNoteContent.trim()) return; // Don't save empty notes
+    try {
+      const newNote = await createNote(newNoteContent);
+      dispatch({ type: 'ADD_NOTE', payload: newNote });
+      setNotification('Added a new note');
+      setIsAdding(false);
+      setNewNoteContent('');
+    } catch (error) {
+      console.error("Error creating note:", error);
+    }
+  };
+
+  const handleCancelNewNote = () => {
+    setIsAdding(false);
+    setNewNoteContent('');
+  };
 
   return (
     <>
+      {/* The Notification Area */}
+      <div className="notification">{notification}</div>
+      
       <h1>My Notes App</h1>
+
+      {/* The Add New Note Section */}
+      <div style={{ textAlign: 'center', marginBottom: '30px' }}>
+        {!isAdding ? (
+          <button name="add_new_note" onClick={() => setIsAdding(true)}>Add new note</button>
+        ) : (
+          <div>
+            <input
+              type="text"
+              value={newNoteContent}
+              name="text_input_new_note"
+              onChange={(e) => setNewNoteContent(e.target.value)}
+            />
+            <button name="text_input_save_new_note" onClick={handleSaveNewNote}>Save</button>
+            <button name="text_input_cancel_new_note" onClick={handleCancelNewNote}>Cancel</button>
+          </div>
+        )}
+      </div>
+
+      {/* Displaying the Notes using our new component */}
       {notes.map((note) => (
-        <div className="note" id={note.id.toString()} key={note.id}>
-          <h2>{note.title}</h2>
-          <small>By {note.author}</small>
-          <br />
-          {note.content}
-        </div>
+        <NoteItem key={note._id} note={note} setNotification={setNotification} />
       ))}
-      <Pagination 
-        currentPage={currentPage} 
-        totalPages={totalPages} 
-        onPageChange={(newPage) => setCurrentPage(newPage)} 
+
+      <Pagination
+        currentPage={currentPage}
+        totalPages={totalPages}
+        onPageChange={handlePageChange}
       />
     </>
   );

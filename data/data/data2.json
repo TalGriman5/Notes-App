@@ -1,0 +1,109 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Octopuses Have Three Hearts and Blue Blood",
+      "content": "Two hearts pump blood to the gills, one to the rest of the body. Their blood is blue because it uses copper-based hemocyanin.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 2,
+      "title": "Sea Otters Hold Hands While Sleeping",
+      "content": "They do this so they don't drift apart in ocean currents. Groups of floating otters are called 'rafts'.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 3,
+      "title": "Wombat Poop Is Cube-Shaped",
+      "content": "Wombats produce perfectly cubic droppings — roughly 100 per night — thanks to elastic variations in their intestines.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 4,
+      "title": "A Group of Flamingos Is a 'Flamboyance'",
+      "content": "Other fun collective nouns: a 'parliament' of owls, a 'murder' of crows, and a 'shrewdness' of apes.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 5,
+      "title": "Elephants Can't Jump",
+      "content": "They are the only mammal that physically cannot jump. Their leg bones point downward, and their weight makes airtime impossible.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 6,
+      "title": "Tardigrades Can Survive in Space",
+      "content": "These 'water bears' can endure vacuum, radiation, and temperatures from -272°C to 150°C. They've been tested in orbit — and survived.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 7,
+      "title": "Butterflies Taste With Their Feet",
+      "content": "Their chemical receptors are on their legs, so they taste the leaves they land on to decide whether to lay eggs.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 8,
+      "title": "A Shrimp's Heart Is in Its Head",
+      "content": "Their circulatory organs, including the heart, are located in the cephalothorax — effectively their head.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 9,
+      "title": "Sloths Hold Their Breath Longer Than Dolphins",
+      "content": "Sloths can hold their breath for up to 40 minutes by slowing their heart rate — longer than most dolphins.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 10,
+      "title": "Cows Have Best Friends",
+      "content": "Studies show cows form close bonds with specific herd-mates and become stressed when separated from them.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 11,
+      "title": "Koalas Have Human-Like Fingerprints",
+      "content": "Koala fingerprints are so similar to human ones they've been mistaken at crime scenes.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 12,
+      "title": "Dolphins Have Names for Each Other",
+      "content": "Each dolphin develops a unique 'signature whistle' that others use to address them — the closest thing to a name in the animal kingdom.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 13,
+      "title": "Hummingbirds Are the Only Birds That Fly Backward",
+      "content": "They can hover, fly backward, and even briefly fly upside down thanks to their unique figure-eight wing motion.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 14,
+      "title": "A Cat's Purr May Promote Healing",
+      "content": "Cats purr at frequencies (25–150 Hz) associated with bone and tissue regeneration. It may even help them heal themselves.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    },
+    {
+      "id": 15,
+      "title": "Pigeons Can Recognize Themselves in Mirrors",
+      "content": "They're one of only a handful of species to pass the mirror self-recognition test, alongside dolphins, elephants, and great apes.",
+      "author": "Wild Kingdom",
+      "author_email": "wild@funfacts.dev"
+    }
+  ]
+}

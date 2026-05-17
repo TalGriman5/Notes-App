@@ -1,0 +1,704 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Jaws Made Everyone Scared of the Ocean",
+      "content": "Spielberg's 1975 film created a new fear of sharks. Its mechanical shark, nicknamed 'Bruce,' broke constantly, forcing suspenseful suggestion over direct shots.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 2,
+      "title": "Star Wars Was Rejected by Almost Every Studio",
+      "content": "George Lucas's 1977 film was turned down by Universal, Disney, and United Artists before 20th Century Fox finally said yes.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 3,
+      "title": "Charlie Chaplin Lost a Chaplin Look-Alike Contest",
+      "content": "He entered incognito and placed somewhere between third and twenty-seventh — exactly where isn't confirmed, but he definitely didn't win.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 4,
+      "title": "Bullet Time Was Invented for The Matrix",
+      "content": "The Wachowskis used an array of 120 still cameras firing in sequence to create the iconic slow-motion rotation effect.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 5,
+      "title": "Titanic Was the Most Expensive Film Ever Made",
+      "content": "Its $200 million budget in 1997 was unprecedented. It went on to earn over $2.2 billion worldwide.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 6,
+      "title": "Mickey Mouse Was Originally Mortimer",
+      "content": "Walt Disney wanted 'Mortimer Mouse,' but his wife Lillian suggested 'Mickey' instead. Mortimer became the name of Mickey's rival.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 7,
+      "title": "The Godfather Almost Wasn't Made",
+      "content": "Paramount nearly fired Coppola multiple times. Pacino was considered 'too short' for Michael; Brando had to screen-test for Vito Corleone.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 8,
+      "title": "Alfred Hitchcock Never Won Best Director",
+      "content": "Despite five nominations and a body of work that defined suspense, he never took home the top Oscar.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 9,
+      "title": "Pulp Fiction Made a 500% Return",
+      "content": "Tarantino's $8.5 million film earned $213 million worldwide in 1994, launching his career and the independent film boom of the '90s.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 10,
+      "title": "The Wilhelm Scream Has Been in 400+ Films",
+      "content": "The stock sound effect, first used in 1951's 'Distant Drums,' is a running Hollywood in-joke inserted into movies, TV, and video games.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 11,
+      "title": "Walt Disney Was Afraid of Mice",
+      "content": "Despite creating Mickey Mouse, Disney reportedly disliked real rodents and found them terrifying.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 12,
+      "title": "LOTR Was Filmed in 438 Consecutive Days",
+      "content": "Peter Jackson shot all three films simultaneously in New Zealand, releasing them one year apart from 2001 to 2003.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 13,
+      "title": "Keanu Reeves Gave Stuntmen Harley-Davidsons",
+      "content": "After The Matrix, he bought his stunt team motorcycles. He's repeated similar gestures on films like John Wick.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 14,
+      "title": "Kubrick Demanded 127 Takes of One Scene",
+      "content": "The Shining featured shots with so many takes that Shelley Duvall's hair began falling out from stress.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 15,
+      "title": "Avatar Held the Box Office Record for 10 Years",
+      "content": "James Cameron's 2009 film reigned until its own sequel era. Then Avengers: Endgame took the crown in 2019 — only for Avatar to reclaim it after re-release.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 16,
+      "title": "Michael Jackson's Thriller Is the Best-Selling Album Ever",
+      "content": "Over 70 million copies sold worldwide. It's the only album to be inducted into the Library of Congress's National Recording Registry.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 17,
+      "title": "Decca Records Rejected The Beatles",
+      "content": "In 1962, Decca signed Brian Poole and the Tremeloes instead. Their quote: 'Guitar groups are on the way out.'",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 18,
+      "title": "Bohemian Rhapsody Has 180 Vocal Overdubs",
+      "content": "Queen recorded the opera section so many times that the master tape became translucent from running back and forth.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 19,
+      "title": "Beethoven Was Deaf When He Composed His 9th",
+      "content": "By 1824, he couldn't hear the audience applauding the premiere. A soprano had to turn him around so he could see the ovation.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 20,
+      "title": "Mozart Wrote His First Opera at Age 11",
+      "content": "'Apollo et Hyacinthus' premiered in 1767. By his death at 35, he had composed over 600 works.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 21,
+      "title": "Elvis Never Performed Outside North America",
+      "content": "Despite his global fame, his manager Colonel Tom Parker prevented international tours — possibly due to his own undocumented immigrant status.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 22,
+      "title": "Bob Dylan Won the Nobel Prize in Literature",
+      "content": "In 2016, for 'creating new poetic expressions within the great American song tradition.' He took two weeks to acknowledge the award.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 23,
+      "title": "Madonna Was Fired From Dunkin' Donuts",
+      "content": "She squirted jelly filling on a customer, allegedly on purpose. She was 19 and broke in New York at the time.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 24,
+      "title": "The Longest Song Recorded Is Over 13 Hours",
+      "content": "'The Rise and Fall of Bossanova' by PC III holds the Guinness record at 13 hours and 23 minutes.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 25,
+      "title": "Phil Collins's 'In the Air Tonight' Drums Were a Studio Fluke",
+      "content": "The iconic drum fill came from an engineer leaving a gated reverb setting on during vocals. Collins loved it and kept it.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 26,
+      "title": "Björk Wore a Swan Dress to the Oscars",
+      "content": "At the 2001 Academy Awards, she arrived in a Marjan Pejoski swan dress and 'laid' six eggs on the red carpet.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 27,
+      "title": "Beatles' 'Yesterday' Is the Most Covered Song",
+      "content": "Over 3,000 recorded covers exist — by artists as varied as Frank Sinatra, Elvis Presley, and Ray Charles.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 28,
+      "title": "Eminem Holds a Guinness Record for Word Density",
+      "content": "'Rap God' contains 1,560 words in just over 6 minutes — about 4.28 words per second.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 29,
+      "title": "Taylor Swift Re-Recorded Her Own Albums",
+      "content": "After a 2019 rights dispute with her former label, she began releasing 'Taylor's Version' masters to reclaim her work.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 30,
+      "title": "ABBA Names Its Members",
+      "content": "A-B-B-A is the first letter of each member's name: Agnetha, Björn, Benny, Anni-Frid.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 31,
+      "title": "Stevie Wonder Has 25 Grammys",
+      "content": "The most of any solo artist. He won his first at age 13 — still the youngest solo Grammy winner ever.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 32,
+      "title": "'Dark Side of the Moon' Charted for 15 Years",
+      "content": "Pink Floyd's 1973 album spent 741 consecutive weeks on the Billboard 200 — more than any other album.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 33,
+      "title": "Dolly Parton Wrote 'I Will Always Love You'",
+      "content": "Whitney Houston's version was the most famous, but Dolly originally wrote and recorded it in 1973 as a farewell to a collaborator.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 34,
+      "title": "'Happy Birthday' Was Copyrighted Until 2016",
+      "content": "Warner/Chappell had collected royalties on it for decades until a federal judge ruled the copyright invalid.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 35,
+      "title": "Ed Sheeran's 'Shape of You' Broke Spotify",
+      "content": "In 2017, it became the first song to cross 2 billion Spotify streams — and later the first to hit 3 billion.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 36,
+      "title": "Elton John's Real Name Is Reginald Dwight",
+      "content": "He changed it in 1967 by combining the names of bandmates Elton Dean and Long John Baldry.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 37,
+      "title": "Freddie Mercury Collected Stamps",
+      "content": "As a child, Mercury kept a detailed stamp album. The collection is now housed at the Postal Museum in London.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 38,
+      "title": "David Bowie's 'Space Oddity' Played From Space",
+      "content": "Canadian astronaut Chris Hadfield filmed a cover of the song aboard the ISS in 2013. Bowie reportedly loved it.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 39,
+      "title": "Eminem's 'Lose Yourself' Was Recorded Between Takes",
+      "content": "Eminem wrote and recorded it during breaks on the 8 Mile set. It won Best Original Song at the 2003 Oscars.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 40,
+      "title": "'Casablanca' Was Originally a Failed Play",
+      "content": "The 1942 film was based on an unproduced play called 'Everybody Comes to Rick's.' Nobody expected it to be a classic.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 41,
+      "title": "Toy Story Was the First Fully CGI Film",
+      "content": "Pixar's 1995 debut took 4 years to make. Each frame averaged 45 minutes to render on Pixar's proprietary hardware.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 42,
+      "title": "Back to the Future's Time Machine Was a Fridge",
+      "content": "In Robert Zemeckis's original script, the DeLorean was a refrigerator. It was changed over fears kids might climb into real fridges.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 43,
+      "title": "Sean Connery Wore a Toupee in Every Bond Film",
+      "content": "He began balding in his early 20s. Every James Bond appearance featured a wig.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 44,
+      "title": "Home Alone Was Rejected by Warner Bros.",
+      "content": "WB thought the script was too expensive. 20th Century Fox bought it for a song — and it became one of the highest-grossing comedies ever.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 45,
+      "title": "Jurassic Park Used Only 15 Minutes of CGI",
+      "content": "The rest was animatronics and practical effects. The T-rex puppet weighed 9 tons.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 46,
+      "title": "The Lion King Is Basically Hamlet",
+      "content": "Disney's 1994 film borrows heavily from Shakespeare's play — down to the vengeful uncle, the ghost-father, and the exiled prince.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 47,
+      "title": "Tom Selleck Almost Played Indiana Jones",
+      "content": "He was set to star but was locked into 'Magnum P.I.' contractually. Harrison Ford got the role — and the rest is history.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 48,
+      "title": "E.T. Was Originally a Horror Film",
+      "content": "Spielberg's early concept was a dark alien-invasion film called 'Night Skies.' It evolved into the beloved 1982 classic.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 49,
+      "title": "Fight Club Flopped in Theaters",
+      "content": "The 1999 film grossed just $100 million on a $63 million budget — a disappointment at the time. DVD sales made it a cult hit.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 50,
+      "title": "Shawshank Redemption Also Bombed",
+      "content": "It grossed only $16 million against a $25 million budget. Video rentals and cable TV turned it into one of the most beloved films ever.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 51,
+      "title": "Heath Ledger Won a Posthumous Oscar",
+      "content": "His transformative performance as the Joker in The Dark Knight won Best Supporting Actor six months after his death in 2008.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 52,
+      "title": "Shrek Was Originally Going to Star Chris Farley",
+      "content": "Farley recorded most of the dialogue before his death in 1997. The role was then rewritten and rerecorded by Mike Myers.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 53,
+      "title": "Frozen Was 70 Years in the Making",
+      "content": "Disney had tried to adapt Hans Christian Andersen's 'The Snow Queen' since the 1940s. Multiple versions failed before the 2013 hit.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 54,
+      "title": "Breaking Bad Was Almost Set in California",
+      "content": "The show's setting moved to New Mexico for tax incentives — which became central to its aesthetic.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 55,
+      "title": "The Game of Thrones Pilot Was Entirely Reshot",
+      "content": "The original pilot tested so badly that HBO reshot almost everything with new actors and directors. The redo launched the franchise.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 56,
+      "title": "Friends Cast Negotiated $1M Per Episode Together",
+      "content": "All six actors agreed to demand the same salary in contract negotiations — becoming the first TV cast to earn $1M per episode each by season 9.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 57,
+      "title": "Netflix Was Born From a $40 Late Fee",
+      "content": "Reed Hastings was charged a $40 late fee for Apollo 13 at Blockbuster. It inspired him to create a subscription-based alternative.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 58,
+      "title": "Stan Lee Appeared in 60+ Marvel Films",
+      "content": "He had cameos in every Marvel Studios film from 2008 until his death in 2018, and in many earlier Marvel adaptations.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 59,
+      "title": "Avengers: Endgame Made $2.79 Billion",
+      "content": "It held the all-time box office record until Avatar's 2022 re-release. Its opening weekend alone was $1.2 billion.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 60,
+      "title": "J.K. Rowling Was Rejected by 12 Publishers",
+      "content": "Harry Potter and the Philosopher's Stone was turned down by a dozen houses before Bloomsbury accepted it — reportedly on a young girl's recommendation.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 61,
+      "title": "Inception's Spinning Hallway Was Real",
+      "content": "Production built a rotating hallway 30 meters long. Joseph Gordon-Levitt performed the fight scene inside it with no CGI.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 62,
+      "title": "Pixar's First Short Was 'Luxo Jr.'",
+      "content": "The 1986 short about a lamp became Pixar's mascot and revolutionized computer animation in under 3 minutes.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 63,
+      "title": "The Godfather Cat Was a Set Stray",
+      "content": "Marlon Brando found the cat wandering the Paramount lot and placed it on his lap during the film's opening scene. It purred so loudly they had to re-record dialogue.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 64,
+      "title": "Meryl Streep Has 21 Oscar Nominations",
+      "content": "More than any other actor. She's won three — and been nominated in nearly every decade since 1979.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 65,
+      "title": "Daniel Radcliffe Earned £90 Million From Harry Potter",
+      "content": "By the last film, he was the highest-paid young actor in the world. He has since used the money to fund independent projects.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 66,
+      "title": "Mad Max: Fury Road Filmed 480 Hours of Footage",
+      "content": "George Miller's crew shot it over 6 months in Namibia. Editing took another 3 years.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 67,
+      "title": "Tom Cruise Really Does His Own Stunts",
+      "content": "He clings to airplanes mid-takeoff, base-jumps, and drives motorcycles off cliffs — often more than once to get the shot right.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 68,
+      "title": "Parasite Was the First Non-English Best Picture Winner",
+      "content": "Bong Joon-ho's 2019 film also won Best Director, Original Screenplay, and International Feature — all in one night.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 69,
+      "title": "Spirited Away Held Japan's Box Office Record for 19 Years",
+      "content": "Studio Ghibli's 2001 film was dethroned only in 2020 — by another anime, 'Demon Slayer: Mugen Train.'",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 70,
+      "title": "Black Panther Was the First Superhero Best Picture Nominee",
+      "content": "The 2018 film's nomination marked a major shift in how superhero films are viewed by the Academy.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 71,
+      "title": "La La Land Was Mistakenly Announced as Best Picture",
+      "content": "At the 2017 Oscars, Warren Beatty was given the wrong envelope. The correct winner, 'Moonlight,' was announced after 2 minutes of confusion.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 72,
+      "title": "Citizen Kane Was a Box Office Failure",
+      "content": "Despite being widely considered one of the greatest films ever made, it lost money in 1941 — partly due to William Randolph Hearst's campaign against it.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 73,
+      "title": "The Wizard of Oz Switched to Color Mid-Film",
+      "content": "When Dorothy enters Munchkinland, the film transitions from sepia to Technicolor — a revelatory moment in 1939 cinema.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 74,
+      "title": "Sound of Music Is the Most-Watched Musical",
+      "content": "The 1965 film has been broadcast every year in many countries. It remains one of the top-grossing films adjusted for inflation.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 75,
+      "title": "Rocky Was Written in 3 Days",
+      "content": "Sylvester Stallone wrote the screenplay in 72 hours and refused to sell unless he could star. It won Best Picture in 1977.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 76,
+      "title": "Die Hard Is a Christmas Movie (Officially)",
+      "content": "Though debated, 20th Century Fox itself classified Die Hard as a Christmas film in promotional materials.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 77,
+      "title": "Forrest Gump Digitally Removed Lt. Dan's Legs",
+      "content": "Gary Sinise wore blue-screen socks, and his legs were erased in post — pioneering digital amputation effects in 1994.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 78,
+      "title": "Schindler's List Was Shot in Black and White",
+      "content": "Spielberg insisted on B&W for authenticity. The girl in the red coat is one of the few color touches in the film.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 79,
+      "title": "The Truman Show Inspired a Real Condition",
+      "content": "Psychiatrists coined 'Truman Show delusion' for patients who believe their lives are being filmed. It's rare but documented.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 80,
+      "title": "American Beauty Used 7,000 Real Rose Petals",
+      "content": "Sam Mendes insisted on real petals for Mena Suvari's iconic bathtub scene — they were heated and glued for positioning.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 81,
+      "title": "Napoleon Dynamite Had a $400,000 Budget",
+      "content": "The 2004 indie film was shot in Jared Hess's hometown in Idaho. It grossed $46 million and became a pop culture phenomenon.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 82,
+      "title": "Rocky Horror Is the Longest-Running Theatrical Release",
+      "content": "It's been in continuous theatrical release since 1975. Midnight screenings still draw costumed crowds every weekend.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 83,
+      "title": "'It's a Wonderful Life' Flopped in 1946",
+      "content": "Capra's now-classic film lost money in its original run. It became iconic only after its copyright lapsed and TV stations aired it free at Christmas.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 84,
+      "title": "The Star Wars Opening Crawl Was Inspired by Flash Gordon",
+      "content": "Lucas grew up watching Flash Gordon serials, which opened with scrolling text. He paid homage with Star Wars's iconic crawl.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 85,
+      "title": "Pirates of the Caribbean Was Based on a Disneyland Ride",
+      "content": "The 1967 theme park attraction inspired the 2003 film, which spawned a $4.5 billion franchise.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 86,
+      "title": "Psycho's Shower Scene Took a Week to Shoot",
+      "content": "Hitchcock used 78 camera setups and 50 cuts over 7 days. The blood was chocolate syrup.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 87,
+      "title": "The Shining Twins Were 12-Year-Old Sisters",
+      "content": "Lisa and Louise Burns were cast specifically for their twin imagery. The line 'Come play with us, Danny' is unscripted.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 88,
+      "title": "ET's Voice Was a Dying Woman's",
+      "content": "Pat Welsh, a chain-smoker with throat damage, voiced E.T. Her raspy voice perfectly fit the alien's sound.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 89,
+      "title": "Queen Rejected 'Bohemian Rhapsody' as a Single",
+      "content": "Their label thought it was too long for radio. Freddie Mercury gave a copy to DJ Kenny Everett, who played it 14 times in one weekend — and the rest is history.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 90,
+      "title": "'Hey Jude' Was Written for a 5-Year-Old",
+      "content": "Paul McCartney wrote it to comfort John Lennon's son Julian during his parents' divorce. It was originally 'Hey Jules.'",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 91,
+      "title": "'Hotel California' Is Ambiguous on Purpose",
+      "content": "The Eagles have said the song is a metaphor for the excesses of 1970s America. Nearly every lyric has been theorized about for decades.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 92,
+      "title": "Abbey Road's Cover Was Shot in 10 Minutes",
+      "content": "On August 8, 1969, a photographer climbed a ladder and took 6 photos. The Beatles crossed the road 3 times. One frame became iconic.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 93,
+      "title": "Radiohead's Kid A Was a Shock",
+      "content": "After the massive success of OK Computer, the band released Kid A in 2000 — an electronic, experimental album that divided fans.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 94,
+      "title": "Nirvana's 'Smells Like Teen Spirit' Was Named After a Deodorant",
+      "content": "A friend wrote 'Kurt smells like Teen Spirit' on his wall — referring to a brand of deodorant. He didn't know what it meant until years later.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 95,
+      "title": "The Beatles Recorded Sgt. Pepper's in 700 Hours",
+      "content": "At the time, it was the longest recording session ever. It's credited with transforming the album as an art form.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 96,
+      "title": "Prince Played 27 Instruments on 'For You'",
+      "content": "His 1978 debut album featured him singing and playing every note — including guitar, piano, drums, and synth.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 97,
+      "title": "AC/DC's 'Back in Black' Is the Second-Best-Selling Album Ever",
+      "content": "Released in 1980 as a tribute to their deceased singer Bon Scott, it has sold over 50 million copies.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 98,
+      "title": "Kurt Cobain Wrote 'Smells Like Teen Spirit' in Minutes",
+      "content": "Dave Grohl recalled the main riff being written during a jam. The song was complete in less than a week.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 99,
+      "title": "Beyoncé's 'Lemonade' Was a Visual Album",
+      "content": "The 2016 album was released as a one-hour HBO film — a genre-blending music-and-film experience that became a cultural landmark.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    },
+    {
+      "id": 100,
+      "title": "Queen's Live Aid Performance Was Called Iconic",
+      "content": "Their 20-minute 1985 set is widely considered the greatest live performance in rock history. Freddie Mercury's 'Ay-Oh' echoed around the world.",
+      "author": "Reel & Rhythm",
+      "author_email": "entertainment@funfacts.dev"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Honey Never Spoils",
+      "content": "Archaeologists have found 3,000-year-old honey in Egyptian tombs that was still edible. Its low water content and acidity prevent bacterial growth.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 2,
+      "title": "Carrots Were Originally Purple",
+      "content": "Until the 17th century, carrots were purple, white, or yellow. Orange carrots were bred by Dutch growers, allegedly to honor the House of Orange.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 3,
+      "title": "Bananas Are Berries, Strawberries Are Not",
+      "content": "Botanically, a berry develops from a single flower with one ovary. Bananas qualify; strawberries are 'aggregate accessory fruits'.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 4,
+      "title": "Pineapple Is Many Fruits Fused Into One",
+      "content": "Each 'eye' on a pineapple is actually a separate fruitlet. The whole thing is a bundle of berries grown together around a core.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 5,
+      "title": "White Chocolate Isn't Really Chocolate",
+      "content": "It contains cocoa butter but no cocoa solids, so technically it's not chocolate at all under most countries' food definitions.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 6,
+      "title": "Ketchup Was Sold as Medicine",
+      "content": "In the 1830s, an Ohio doctor marketed tomato ketchup as a cure for indigestion, diarrhea, and jaundice — in pill form.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 7,
+      "title": "Peanuts Are Legumes, Not Nuts",
+      "content": "They grow underground like beans and lentils. True nuts (like walnuts and hazelnuts) grow on trees and have hard shells.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 8,
+      "title": "Tomatoes Were Considered Poisonous for 200 Years",
+      "content": "Wealthy Europeans ate off pewter plates, which reacted with tomato acid to leach lead — making them sick and blaming the fruit.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 9,
+      "title": "Chocolate Was Once Used as Currency",
+      "content": "The Aztecs valued cacao beans so much they used them as money. A turkey cost 100 beans, an avocado just three.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 10,
+      "title": "Lobster Was Once Prison Food",
+      "content": "In colonial America, lobster was so plentiful it was fed to prisoners and servants — so much so that some sued to limit lobster meals to twice a week.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 11,
+      "title": "Cashews Grow Outside Their Fruit",
+      "content": "Each cashew hangs from the bottom of a cashew apple, attached to the outside. The shell contains a toxic resin related to poison ivy.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 12,
+      "title": "Vanilla Is the Second-Most-Expensive Spice",
+      "content": "Only saffron costs more. Vanilla pods come from orchids and must be hand-pollinated, making them labor-intensive to produce.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 13,
+      "title": "Swiss Cheese Holes Are Called 'Eyes'",
+      "content": "A cheese without holes is called 'blind'. The holes form when bacteria release carbon dioxide during aging.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 14,
+      "title": "A Strawberry Has About 200 Seeds — on the Outside",
+      "content": "Technically, each 'seed' is a separate fruit (an achene), and what we eat is actually the enlarged flower receptacle.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 15,
+      "title": "Caesar Salad Was Invented in Mexico",
+      "content": "Chef Caesar Cardini created it in 1924 at his restaurant in Tijuana, Mexico — not in Italy or ancient Rome.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 16,
+      "title": "French Fries Are Belgian",
+      "content": "Belgians have been frying potatoes since the 1600s. American soldiers in WWI encountered them in French-speaking Belgium and called them 'French'.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 17,
+      "title": "Fortune Cookies Were Invented in San Francisco",
+      "content": "They were created by Japanese bakers in California in the early 1900s. They're rarely found in China itself.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 18,
+      "title": "Coca-Cola Would Be Green Without Coloring",
+      "content": "The original syrup is green. Caramel coloring gives Coke its iconic brown hue.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 19,
+      "title": "Almonds Are Members of the Peach Family",
+      "content": "Almonds, peaches, cherries, and plums are all 'drupes' — fruits with a pit. The almond we eat is the kernel inside the pit.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 20,
+      "title": "The World's Priciest Coffee Comes From Poop",
+      "content": "Kopi Luwak is made from coffee cherries eaten and excreted by civets. Their digestive enzymes give the beans a distinctive flavor.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 21,
+      "title": "Hot Chocolate Tastes Better in Orange Cups",
+      "content": "A study by food scientist Charles Spence found orange and cream-colored cups enhance the flavor perception of hot chocolate.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 22,
+      "title": "Apples Float Because They're 25% Air",
+      "content": "The air pockets in apples make them float — which is why bobbing for apples works.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 23,
+      "title": "Rhubarb Leaves Are Poisonous",
+      "content": "Only the stalks are edible. The leaves contain toxic levels of oxalic acid that can cause kidney failure if eaten.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 24,
+      "title": "The Hottest Pepper Is 'Pepper X'",
+      "content": "Officially certified in 2023 at 2.69 million Scoville units, Pepper X dethroned the Carolina Reaper as the world's hottest chili.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 25,
+      "title": "Ancient Egyptians Used Honey as Medicine",
+      "content": "Beyond eating it, they packed honey onto wounds as an antibacterial dressing — a practice modern medicine has validated.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 26,
+      "title": "McDonald's Tried Bubblegum-Flavored Broccoli",
+      "content": "In an attempt to make vegetables appealing to kids, McDonald's tested bubblegum-flavored broccoli. The children were confused. It never launched.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 27,
+      "title": "Pistachios Can Spontaneously Combust",
+      "content": "When improperly stored, piles of pistachios can self-heat and catch fire due to oil oxidation. They're classified as a hazardous cargo.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 28,
+      "title": "Ice Cream Was Once Flavored With Goat Cheese",
+      "content": "Early ice creams used whatever dairy was available. Parmesan, brown bread, and goat cheese ice creams were popular in 18th-century Europe.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 29,
+      "title": "Nutmeg Can Cause Hallucinations",
+      "content": "In large doses, nutmeg contains myristicin, a compound that can cause hallucinations, nausea, and delirium lasting days.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    },
+    {
+      "id": 30,
+      "title": "Arachibutyrophobia Is a Real Word",
+      "content": "It's the fear of peanut butter sticking to the roof of your mouth. Yes, that has a scientific name.",
+      "author": "Foodie Files",
+      "author_email": "food@funfacts.dev"
+    }
+  ]
+}
