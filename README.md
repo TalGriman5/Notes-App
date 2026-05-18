@@ -38,7 +38,7 @@ The backend tests run the server automatically. You do not need to start the bac
 
 ```bash
 cd backend
-npm test
+npm run test
 ```
 
 Frontend End-to-End Tests (Playwright)
@@ -46,7 +46,7 @@ To run the Playwright tests, make sure both the backend and frontend servers are
 
 ```bash
 cd frontend
-npx playwright test
+npm run test
 ```
 
 (Optional) To watch the tests visually, run: npx playwright test --ui
