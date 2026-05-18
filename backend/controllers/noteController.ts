@@ -20,7 +20,7 @@ export const getNoteById = async (req: Request, res: Response) => {
 
 // GET /notes/index/:index
 export const getNoteByIndex = async (req: Request, res: Response) => {
-  const index = parseInt(req.params.index as string);
+  const index = parseInt(req.params.i as string);
   if (isNaN(index) || index < 0) {
     return res.status(400).json({ error: 'Invalid index format' }); 
   }
@@ -49,7 +49,7 @@ export const updateNoteById = async (req: Request, res: Response) => {
 
 // PUT /notes/index/:index
 export const updateNoteByIndex = async (req: Request, res: Response) => {
-  const index = parseInt(req.params.index as string);
+  const index = parseInt(req.params.i as string);
   if (isNaN(index) || index < 0) {
     return res.status(400).json({ error: 'Invalid index format' });
   }
@@ -72,7 +72,7 @@ export const deleteNoteById = async (req: Request, res: Response) => {
 
 // DELETE /notes/index/:index
 export const deleteNoteByIndex = async (req: Request, res: Response) => {
-  const index = parseInt(req.params.index as string);
+  const index = parseInt(req.params.i as string);
   if (isNaN(index) || index < 0) {
     return res.status(400).json({ error: 'Invalid index format' });
   }

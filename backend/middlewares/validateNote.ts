@@ -1,20 +1,18 @@
 import { Request, Response, NextFunction } from 'express';
 
-// middleware to validate note data before it reaches the controller
 export const validateNote = (req: Request, res: Response, next: NextFunction) => {
-  const { title, content, author } = req.body;
+  const { content, author } = req.body;
 
-  // make sure title exists and is not just empty spaces
-  if (!title || typeof title !== 'string' || title.trim() === '') {
-    return res.status(400).json({ error: 'Title is required' });
-  }
-
-  // make sure content exists
+  // make sure content exists 
   if (!content || typeof content !== 'string' || content.trim() === '') {
     return res.status(400).json({ error: 'Content is required' });
   }
 
-  // author is optional, but if provided, it must have name and email
+  // if title is missing , give it a default
+  if (!req.body.title || typeof req.body.title !== 'string' || req.body.title.trim() === '') {
+    req.body.title = 'Untitled Note';
+  }
+
   if (author) {
     if (!author.name || typeof author.name !== 'string' || author.name.trim() === '') {
       return res.status(400).json({ error: 'Author name is required' });
@@ -24,6 +22,5 @@ export const validateNote = (req: Request, res: Response, next: NextFunction) =>
     }
   }
 
-  // if everything is valid, pass the request to the controller
   next();
 };
