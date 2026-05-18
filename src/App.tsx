@@ -39,10 +39,23 @@ function App() {
 
   // Add Note Handlers
   const handleSaveNewNote = async () => {
-    if (!newNoteContent.trim()) return; // Don't save empty notes
+    if (!newNoteContent.trim()) return; // don't save empty notes
+    
     try {
-      const newNote = await createNote(newNoteContent);
-      dispatch({ type: 'ADD_NOTE', payload: newNote });
+      // save the new note to the db
+      await createNote(newNoteContent);
+      
+      // fetch fresh data from the server so pagination doesn't break
+      const { notes: updatedNotes, totalCount } = await fetchNotes(currentPage);
+      dispatch({ type: 'SET_NOTES', payload: updatedNotes });
+      
+      // update total pages if needed
+      if (totalCount) {
+        const calculatedTotalPages = Math.ceil(Number(totalCount) / POSTS_PER_PAGE);
+        dispatch({ type: 'SET_TOTAL_PAGES', payload: calculatedTotalPages });
+      }
+
+      // show success message and reset UI
       setNotification('Added a new note');
       setIsAdding(false);
       setNewNoteContent('');
