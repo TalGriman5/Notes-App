@@ -17,11 +17,12 @@ The repository is divided into two main folders:
 ### Prerequisites
 Create a `.env` file inside the `backend` folder with your MongoDB connection string (e.g., `MONGODB_CONNECTION_URL=mongodb+srv://...`).
 
-### 1. Start the Backend Server (Terminal 1)
+## Start the Backend Server (Terminal 1)
 ```bash
 cd backend
 npm install
 npm run dev
+```
 
 ## Start the Frontend App (Terminal 2)
 
@@ -29,6 +30,7 @@ npm run dev
 cd frontend
 npm install
 npm run dev
+```
 
 ## 🧪 Running Tests
 Backend Tests (Jest)
@@ -37,6 +39,7 @@ The backend tests run the server automatically. You do not need to start the bac
 ```bash
 cd backend
 npm test
+```
 
 Frontend End-to-End Tests (Playwright)
 To run the Playwright tests, make sure both the backend and frontend servers are running first (see instructions above). Then, open a 3rd terminal:
@@ -44,6 +47,7 @@ To run the Playwright tests, make sure both the backend and frontend servers are
 ```bash
 cd frontend
 npx playwright test
+```
 
 (Optional) To watch the tests visually, run: npx playwright test --ui
 
