@@ -3,7 +3,7 @@ import { createNote, fetchNotes } from './api/notesApi';
 import './App.css';
 import NoteItem from './components/NoteItem';
 import Pagination from './components/Pagination';
-import { NoteContext } from './context/NoteContext';
+import { NoteContext } from './contexts/NoteContext';
 
 const POSTS_PER_PAGE = 10;
 

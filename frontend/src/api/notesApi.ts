@@ -1,5 +1,5 @@
 import axios from 'axios';
-import type { Note } from '../context/NoteContext';
+import type { Note } from '../contexts/NoteContext';
 
 const BASE_URL = 'http://localhost:3001/notes';
 

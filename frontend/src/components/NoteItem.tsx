@@ -1,7 +1,7 @@
 import { useContext, useState } from 'react';
 import { deleteNote, updateNote } from '../api/notesApi';
-import type { Note } from '../context/NoteContext';
-import { NoteContext } from '../context/NoteContext';
+import type { Note } from '../contexts/NoteContext';
+import { NoteContext } from '../contexts/NoteContext';
 
 interface NoteItemProps {
   note: Note;
