@@ -1,48 +1,51 @@
-# Notes App 📝
+# Notes App 📝 - HW2
 
-This is a React application built for the Web Development course assignment.
-It allows users to view and manage notes.
+This is a full-stack application built for the Web Development course assignment. It allows users to view and manage notes, utilizing a React frontend and an Express backend connected to a MongoDB database.
 
 ## Technologies Used
-* React
-* TypeScript
-* Vite
-* JSON Server (for backend mockup)
+* **Frontend:** React, TypeScript, Vite
+* **Backend:** Node.js, Express, TypeScript, MongoDB (Mongoose)
+* **Testing:** Playwright (Frontend E2E), Jest & Supertest (Backend)
+
+## Project Structure
+The repository is divided into two main folders:
+* `/frontend` - Contains the React application and Playwright tests.
+* `/backend` - Contains the Express server, MongoDB configuration, and Jest tests.
 
 ## How to Run the Project
 
-1. Clone the repository
-2. Install dependencies:
-   ```bash
-   npm install
+### Prerequisites
+Create a `.env` file inside the `backend` folder with your MongoDB connection string (e.g., `MONGODB_CONNECTION_URL=mongodb+srv://...`).
 
-3. Start the JSON server (backend):
-   ```bash
-   npx json-server --port 3001 --watch ./data/notes.json
+### 1. Start the Backend Server (Terminal 1)
+```bash
+cd backend
+npm install
+npm run dev
 
-4. Start the React development server:
-   ```bash
-   npm run dev
+## Start the Frontend App (Terminal 2)
 
-## 🧪 Running End-to-End Tests (Playwright)
-To run the automated tests, make sure your local development environment is fully up and running first. You will need 3 separate terminals.
+```bash
+cd frontend
+npm install
+npm run dev
 
-1. Terminal 1 - Start the Backend Server:
-   ```bash
-   npx json-server --port 3001 --watch ./data/notes.json
+## 🧪 Running Tests
+Backend Tests (Jest)
+The backend tests run the server automatically. You do not need to start the backend server manually for this.
 
-3. Terminal 2 - Start the Frontend App:
-   ```bash
-   npm run dev
+```bash
+cd backend
+npm test
 
-5. Terminal 3 - Run the Playwright Tests:
-Once the app is running (usually on http://localhost:5173), run the tests specific to this project:
-   ```bash
-   npx playwright test tests/
+Frontend End-to-End Tests (Playwright)
+To run the Playwright tests, make sure both the backend and frontend servers are running first (see instructions above). Then, open a 3rd terminal:
 
- (Optional) If you want to watch the tests execute visually in the browser, run:
-   ```bash
-   npx playwright test tests/ --ui
+```bash
+cd frontend
+npx playwright test
+
+(Optional) To watch the tests visually, run: npx playwright test --ui
 
 
 
