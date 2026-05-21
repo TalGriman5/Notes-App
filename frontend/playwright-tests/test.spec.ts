@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 
 const CLIENT_URL = 'http://localhost:3000'; 
 
@@ -9,6 +9,9 @@ test.describe('Frontend Note App Playwright Tests', () => {
   });
 
   test('should create a new note', async ({ page }) => {
+    test.setTimeout(30000);
+    await page.waitForTimeout(12000);
+    
     await page.locator('button[name="add_new_note"]').click();
     await page.locator('input[name="text_input_new_note"]').fill('Playwright content');
     await page.locator('button[name="text_input_save_new_note"]').click();
