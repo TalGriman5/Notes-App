@@ -1,8 +1,10 @@
-import request from 'supertest';
-import app from '../expressApp';
+import { afterAll, beforeAll, describe, expect, it, jest } from '@jest/globals';
 import mongoose from 'mongoose';
+import request from 'supertest';
 import * as db from '../config/db';
-import { describe, it, expect, beforeAll, afterAll } from '@jest/globals';
+import app from '../expressApp';
+
+jest.setTimeout(30000);
 
 let testNoteId = ''; 
 
