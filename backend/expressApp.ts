@@ -1,24 +1,28 @@
-import express from 'express';
+import express, { Request, Response, NextFunction } from 'express';
 import cors from 'cors';
-import 'express-async-errors'; // saves us from writing try/catch in every route
+import 'express-async-errors'; 
 import noteRoutes from './routes/noteRoutes';
+import { requestLogger } from './middlewares/logger'; 
 
 const app = express();
 
-// parse incoming json requests
 app.use(express.json()); 
 
-// setup cors to allow the frontend to read the total count header for pagination
 app.use(cors({
   exposedHeaders: ['X-Total-Count'],
 }));
 
-// connect our notes router to the /notes path
+app.use(requestLogger);
+
 app.use('/notes', noteRoutes);
 
-// simple health check route (recommended in the README)
 app.get('/health', (req, res) => {
   res.send('OK');
+});
+
+app.use((err: any, req: Request, res: Response, next: NextFunction) => {
+  const status = err.status || 500;
+  res.status(status).json({ error: err.message || 'Internal Server Error' });
 });
 
 export default app;

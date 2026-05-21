@@ -1,15 +1,10 @@
 import Note, { INote } from '../models/Note';
 
-// get notes with pagination (max 10) and total count for the frontend header
-export const getNotes = async (page: number = 1) => {
-  const limit = 10;
-  // if page is 1, skip 0. if page is 2, skip 10, etc.
+export const getNotes = async (page: number = 1, limit: number = 10) => {
   const skip = (page - 1) * limit; 
   
-  // we need the total count so the frontend knows how many pages to render
   const totalCount = await Note.countDocuments();
   
-  // fetching exactly as the README instructed: sorted by newest first
   const notes = await Note.find()
     .sort({ _id: -1 })
     .skip(skip)

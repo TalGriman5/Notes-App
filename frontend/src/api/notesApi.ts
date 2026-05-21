@@ -4,7 +4,7 @@ import type { Note } from '../contexts/NoteContext';
 const BASE_URL = 'http://localhost:3001/notes';
 
 export const fetchNotes = async (page: number) => {
-  const response = await axios.get(BASE_URL, { params: { _page: page } });
+  const response = await axios.get(BASE_URL, { params: { _page: page, _per_page: 10 } });
   return {
     notes: response.data,
     totalCount: response.headers['x-total-count']

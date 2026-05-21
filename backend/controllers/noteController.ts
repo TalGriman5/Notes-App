@@ -1,10 +1,14 @@
 import { Request, Response } from 'express';
 import * as noteService from '../services/noteService';
+import { DEFAULT_PAGE_LIMIT } from '../consts';
 
-// GET /notes?_page=X
+// GET /notes?_page=X&_per_page=Y
 export const getNotes = async (req: Request, res: Response) => {
   const page = parseInt(req.query._page as string) || 1;
-  const { notes, totalCount } = await noteService.getNotes(page);
+  const limit = parseInt(req.query._per_page as string) || DEFAULT_PAGE_LIMIT; 
+  
+  const { notes, totalCount } = await noteService.getNotes(page, limit);
+  
   res.setHeader('X-Total-Count', totalCount.toString());
   res.status(200).json(notes);
 };
