@@ -6,7 +6,6 @@ export default defineConfig({
   expect: {
     timeout: 10000,
   },
-  retries: 2,
   use: {
     headless: true,
   },
