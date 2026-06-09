@@ -1,6 +1,5 @@
-import mongoose, { Schema, Document } from 'mongoose';
+import mongoose, { Schema, Document, Types } from 'mongoose';
 
-// typescript interface to help us catch errors while coding
 export interface INote extends Document {
   title: string;
   author: {
@@ -8,9 +7,9 @@ export interface INote extends Document {
     email: string;
   } | null;
   content: string;
+  user: Types.ObjectId;
 }
 
-// the actual mongoose schema strictly following the README requirements
 const NoteSchema: Schema = new Schema({
   title: { 
     type: String, 
@@ -21,13 +20,16 @@ const NoteSchema: Schema = new Schema({
       name: { type: String, required: true },
       email: { type: String, required: true }
     },
-    default: null // the readme says author can be null
+    default: null
   },
   content: { 
     type: String, 
     required: true 
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User'
   }
 });
 
-// we use 'Note' but mongoose will automatically create a collection named 'notes'
 export default mongoose.model<INote>('Note', NoteSchema);
