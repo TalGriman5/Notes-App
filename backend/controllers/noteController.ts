@@ -1,6 +1,6 @@
 import { Request, Response } from 'express';
-import * as noteService from '../services/noteService';
 import { DEFAULT_PAGE_LIMIT } from '../consts';
+import * as noteService from '../services/noteService';
 
 // GET /notes?_page=X&_per_page=Y
 export const getNotes = async (req: Request, res: Response) => {
@@ -38,16 +38,26 @@ export const getNoteByIndex = async (req: Request, res: Response) => {
 
 // POST /notes
 export const createNote = async (req: Request, res: Response) => {
-  const newNote = await noteService.createNote(req.body);
+  // attach the user ID from the token to the note before saving
+  const noteData = { ...req.body, user: req.user?.id };
+  const newNote = await noteService.createNote(noteData);
   res.status(201).json(newNote); 
 };
 
 // PUT /notes/:id
 export const updateNoteById = async (req: Request, res: Response) => {
-  const updatedNote = await noteService.updateNoteById(req.params.id as string, req.body);
-  if (!updatedNote) {
+  // first, get the note to check who owns it
+  const note = await noteService.getNoteById(req.params.id as string);
+  if (!note) {
     return res.status(404).json({ error: 'Note not found' });
   }
+
+  // make sure the logged-in user is the author of the note
+  if (note.user?.toString() !== req.user?.id) {
+    return res.status(401).json({ error: 'Unauthorized to edit this note' });
+  }
+
+  const updatedNote = await noteService.updateNoteById(req.params.id as string, req.body);
   res.status(200).json(updatedNote);
 };
 
@@ -58,19 +68,31 @@ export const updateNoteByIndex = async (req: Request, res: Response) => {
     return res.status(400).json({ error: 'Invalid index format' });
   }
   
-  const updatedNote = await noteService.updateNoteByIndex(index, req.body);
-  if (!updatedNote) {
+  // authorization check for by-index
+  const note = await noteService.getNoteByIndex(index);
+  if (!note) {
     return res.status(404).json({ error: 'Note not found' });
   }
+  if (note.user?.toString() !== req.user?.id) {
+    return res.status(401).json({ error: 'Unauthorized to edit this note' });
+  }
+
+  const updatedNote = await noteService.updateNoteByIndex(index, req.body);
   res.status(200).json(updatedNote);
 };
 
 // DELETE /notes/:id
 export const deleteNoteById = async (req: Request, res: Response) => {
-  const deletedNote = await noteService.deleteNoteById(req.params.id as string);
-  if (!deletedNote) {
+  // check ownership before deleting
+  const note = await noteService.getNoteById(req.params.id as string);
+  if (!note) {
     return res.status(404).json({ error: 'Note not found' });
   }
+  if (note.user?.toString() !== req.user?.id) {
+    return res.status(401).json({ error: 'Unauthorized to delete this note' });
+  }
+
+  await noteService.deleteNoteById(req.params.id as string);
   res.status(204).send(); 
 };
 
@@ -81,10 +103,16 @@ export const deleteNoteByIndex = async (req: Request, res: Response) => {
     return res.status(400).json({ error: 'Invalid index format' });
   }
   
-  const deletedNote = await noteService.deleteNoteByIndex(index);
-  if (!deletedNote) {
+  // check ownership before deleting
+  const note = await noteService.getNoteByIndex(index);
+  if (!note) {
     return res.status(404).json({ error: 'Note not found' });
   }
+  if (note.user?.toString() !== req.user?.id) {
+    return res.status(401).json({ error: 'Unauthorized to delete this note' });
+  }
+
+  await noteService.deleteNoteByIndex(index);
   res.status(204).send();
 };
 
