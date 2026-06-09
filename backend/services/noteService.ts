@@ -60,3 +60,12 @@ export const deleteNoteByIndex = async (index: number) => {
 export const deleteAllNotes = async () => {
   return await Note.deleteMany({});
 };
+
+// filter notes for the AI tool calling
+export const filterNotes = async (query: string) => {
+  // $regex allows substring matching, $options: 'i' makes it case-insensitive
+  const notes = await Note.find({ content: { $regex: query, $options: 'i' } })
+    .sort({ _id: 1 }) // sort by id ascending = chronological order
+    .limit(10);
+  return notes;
+};

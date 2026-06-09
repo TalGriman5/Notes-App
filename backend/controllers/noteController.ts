@@ -124,3 +124,18 @@ export const deleteAllNotes = async (req: Request, res: Response) => {
   }
   res.status(403).json({ error: 'Forbidden: Can only delete all in dev mode' });
 };
+
+// GET /notes/filter?query=<q>
+export const filterNotes = async (req: Request, res: Response) => {
+  const query = req.query.query as string;
+  
+  if (!query) {
+    return res.status(400).json({ error: 'query parameter is missing' });
+  }
+
+  const notes = await noteService.filterNotes(query);
+  
+  // readme requires this header
+  res.setHeader('X-Total-Count', notes.length.toString());
+  res.status(200).json(notes);
+};
