@@ -15,7 +15,7 @@ function Login() {
     try {
       const data = await loginUser({ username, password });
       //save the token in our react state
-      login(data.token, data.username);
+      login(data.token, data.username, data.name, data.email);
       history.push('/'); // redirect back home
     } catch (err) {
       setError('Invalid username or password'); // hw3 requested behavior

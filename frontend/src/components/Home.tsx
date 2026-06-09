@@ -20,11 +20,11 @@ function Home() {
   const [isAdding, setIsAdding] = useState(false);
   const [newNoteContent, setNewNoteContent] = useState('');
   
-  // hw3: AI feature states
+  //  AI feature states
   const [showAiPrompt, setShowAiPrompt] = useState(false);
   const [aiPrompt, setAiPrompt] = useState('');
 
-  // hw3: Caching logic
+  // Caching logic
   useEffect(() => {
     const loadData = async () => {
       // 1. If current page is in cache, load it immediately
@@ -59,7 +59,7 @@ function Home() {
   const handleSaveNewNote = async () => {
     if (!newNoteContent.trim() || !auth.token || !auth.username) return;
     try {
-      await createNote(newNoteContent, auth.token, auth.username);
+      await createNote(newNoteContent, auth.token, auth.name!, auth.email!);
       
       const { notes: updatedNotes, totalCount } = await fetchNotes(currentPage);
       dispatch({ type: 'SET_NOTES', payload: { page: currentPage, notes: updatedNotes } });
@@ -75,7 +75,7 @@ function Home() {
     }
   };
 
-  // hw3: handle AI Generate button click
+  //  handle AI Generate button click
   const handleAiSubmit = async () => {
     if (!aiPrompt.trim() || !auth.token) return;
     try {
@@ -122,11 +122,11 @@ function Home() {
                   rows={4}
                   cols={40}
                 />
-                {/* hw3: AI Assistant Button */}
+                {/*  AI Assistant Button */}
                 <button data-testid="help_me_write" onClick={() => setShowAiPrompt(!showAiPrompt)}>★</button>
               </div>
 
-              {/* hw3: AI Prompt Input Area */}
+              {/*  AI Prompt Input Area */}
               {showAiPrompt && (
                 <div style={{ display: 'flex', gap: '5px', marginTop: '10px' }}>
                   <input 

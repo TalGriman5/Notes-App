@@ -38,5 +38,5 @@ export const loginUser = async (username: string, passwordPlain: string) => {
   const token = jwt.sign(userForToken, JWT_SECRET);
 
   // returning what the frontend needs
-  return { token, username: user.username, name: user.name };
+  return { token, username: user.username, name: user.name, email: user.email };
 };

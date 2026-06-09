@@ -1,6 +1,6 @@
 import { useContext, useState } from 'react';
 import { deleteNote, updateNote } from '../api/notesApi';
-import { AuthContext } from '../contexts/AuthContext'; // hw3: import auth context
+import { AuthContext } from '../contexts/AuthContext'; //  import auth context
 import type { Note } from '../contexts/NoteContext';
 import { NoteContext } from '../contexts/NoteContext';
 
@@ -11,13 +11,13 @@ interface NoteItemProps {
 
 export default function NoteItem({ note, setNotification }: NoteItemProps) {
   const { dispatch } = useContext(NoteContext);
-  const { auth } = useContext(AuthContext); // hw3: get the current logged-in user
+  const { auth } = useContext(AuthContext); // get the current logged-in user
   
   const [isEditing, setIsEditing] = useState(false);
   const [editContent, setEditContent] = useState(note.content);
 
-  // hw3: show edit/delete only if logged in AND the note belongs to the user
-  const isOwner = auth.token && (auth.username === note.author?.name);
+  // show edit/delete only if logged in AND the note belongs to the user
+  const isOwner = auth.token && (auth.email === note.author?.email);
 
   const handleDelete = async () => {
     if (!auth.token) return;
@@ -67,7 +67,7 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
         <>
           {note.content}
           <br />
-          {/* hw3: render buttons conditionally based on isOwner */}
+          {/*  render buttons conditionally based on isOwner */}
           {isOwner && (
             <>
               <button data-testid={`delete-${note._id}`} onClick={handleDelete}>Delete</button>

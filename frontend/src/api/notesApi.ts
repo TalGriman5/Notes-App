@@ -18,12 +18,11 @@ export const fetchNotes = async (page: number) => {
   };
 };
 
-// hw3: updated createNote to include the real user details as the author
-export const createNote = async (content: string, token: string, username: string) => {
+export const createNote = async (content: string, token: string, name: string, email: string) => {
   const newNote = {
     title: "New Note",
     content: content,
-    author: { name: username, email: `${username}@example.com` }
+    author: { name: name, email: email } // exact details from state
   };
   const response = await axios.post(BASE_URL, newNote, getAuthHeaders(token));
   return response.data;
@@ -38,7 +37,7 @@ export const deleteNote = async (id: string, token: string) => {
   await axios.delete(`${BASE_URL}/${id}`, getAuthHeaders(token));
 };
 
-// --- hw3 auth api ---
+// auth api 
 
 export const loginUser = async (credentials: any) => {
   const response = await axios.post(`${AUTH_URL}/login`, credentials);
@@ -51,7 +50,7 @@ export const registerUser = async (userData: any) => {
   return response.data;
 };
 
-// hw3: API call for the Notes-based AI assistant
+//  API call for the Notes-based AI assistant
 export const completeAi = async (prompt: string, token: string) => {
   const response = await axios.post(`${AUTH_URL}/ai/complete`, { prompt }, getAuthHeaders(token));
   return response.data; // expects { text: string }
