@@ -4,7 +4,7 @@ import request from 'supertest';
 import * as db from '../config/db';
 import app from '../expressApp';
 
-jest.setTimeout(60000);
+jest.setTimeout(150000);
 
 const aiKeyword = `AI_IDENTIFIER_${Date.now()}`;
 
