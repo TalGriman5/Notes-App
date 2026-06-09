@@ -2,6 +2,7 @@ import express, { Request, Response, NextFunction } from 'express';
 import cors from 'cors';
 import 'express-async-errors'; 
 import noteRoutes from './routes/noteRoutes';
+import userRoutes from './routes/userRoutes'; 
 import { requestLogger } from './middlewares/logger'; 
 
 const app = express();
@@ -15,6 +16,7 @@ app.use(cors({
 app.use(requestLogger);
 
 app.use('/notes', noteRoutes);
+app.use('/', userRoutes); // mount the auth routes
 
 app.get('/health', (req, res) => {
   res.send('OK');
