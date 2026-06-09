@@ -95,7 +95,7 @@ function Home() {
       setNotification('Failed to generate AI response');
     }
   };
-console.log("My cache is:", cache);
+  
   return (
     <>
       <div className="notification">{notification}</div>

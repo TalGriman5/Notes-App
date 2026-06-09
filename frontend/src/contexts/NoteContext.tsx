@@ -38,8 +38,7 @@ const noteReducer = (state: AppState, action: Action): AppState => {
     case 'SET_NOTES':
       return { 
         ...state, 
-        notes: action.payload.notes,
-        //  save the fetched page into our cache dictionary
+        notes: action.payload.page === state.currentPage ? action.payload.notes : state.notes,
         cache: { ...state.cache, [action.payload.page]: action.payload.notes }
       };
     case 'SET_TOTAL_PAGES':

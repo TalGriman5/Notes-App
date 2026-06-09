@@ -7,24 +7,34 @@ import app from '../expressApp';
 jest.setTimeout(30000);
 
 let testNoteId = ''; 
+let token = ''; 
 
 beforeAll(async () => {
-  // connect to db before tests run
   await db.connectDB();
 });
 
 afterAll(async () => {
-  // close db connection after tests finish
   await mongoose.connection.close();
 });
 
 describe('Notes CRUD API Tests', () => {
+  it('should setup a user and get auth token', async () => {
+    const user = { name: 'CRUD User', email: 'crud@test.com', username: `crud_${Date.now()}`, password: '123' };
+    await request(app).post('/users').send(user);
+    const loginRes = await request(app).post('/login').send({ username: user.username, password: user.password });
+    token = loginRes.body.token;
+    expect(token).toBeDefined();
+  });
+
   it('should create a new note (POST)', async () => {
-    const res = await request(app).post('/notes').send({
-      title: 'Jest Note',
-      content: 'Test content',
-      author: { name: 'Tester', email: 'test@bgu.ac.il' }
-    });
+    const res = await request(app)
+      .post('/notes')
+      .set('Authorization', `Bearer ${token}`) 
+      .send({
+        title: 'Jest Note',
+        content: 'Test content',
+        author: { name: 'Tester', email: 'test@bgu.ac.il' }
+      });
     expect(res.status).toBe(201);
     expect(res.body).toHaveProperty('_id');
     testNoteId = res.body._id;
@@ -37,16 +47,21 @@ describe('Notes CRUD API Tests', () => {
   });
 
   it('should update the note (PUT)', async () => {
-    const res = await request(app).put(`/notes/${testNoteId}`).send({
-      title: 'Updated Jest Note',
-      content: 'Test content',
-      author: { name: 'Tester', email: 'test@bgu.ac.il' }
-    });
+    const res = await request(app)
+      .put(`/notes/${testNoteId}`)
+      .set('Authorization', `Bearer ${token}`) 
+      .send({
+        title: 'Updated Jest Note',
+        content: 'Test content',
+        author: { name: 'Tester', email: 'test@bgu.ac.il' }
+      });
     expect(res.status).toBe(200);
   });
 
   it('should delete the note (DELETE)', async () => {
-    const res = await request(app).delete(`/notes/${testNoteId}`);
+    const res = await request(app)
+      .delete(`/notes/${testNoteId}`)
+      .set('Authorization', `Bearer ${token}`); 
     expect(res.status).toBe(204);
   });
 });
