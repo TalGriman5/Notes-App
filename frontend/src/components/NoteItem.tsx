@@ -1,5 +1,6 @@
 import { useContext, useState } from 'react';
 import { deleteNote, updateNote } from '../api/notesApi';
+import { AuthContext } from '../contexts/AuthContext'; // hw3: import auth context
 import type { Note } from '../contexts/NoteContext';
 import { NoteContext } from '../contexts/NoteContext';
 
@@ -10,15 +11,18 @@ interface NoteItemProps {
 
 export default function NoteItem({ note, setNotification }: NoteItemProps) {
   const { dispatch } = useContext(NoteContext);
+  const { auth } = useContext(AuthContext); // hw3: get the current logged-in user
   
-  // Local state to manage Edit Mode
   const [isEditing, setIsEditing] = useState(false);
   const [editContent, setEditContent] = useState(note.content);
 
+  // hw3: show edit/delete only if logged in AND the note belongs to the user
+  const isOwner = auth.token && (auth.username === note.author?.name);
+
   const handleDelete = async () => {
+    if (!auth.token) return;
     try {
-      await deleteNote(note._id);
-      // Update central store
+      await deleteNote(note._id, auth.token); // pass token to api
       dispatch({ type: 'DELETE_NOTE', payload: note._id });
       setNotification('Note deleted');
     } catch (error) {
@@ -27,9 +31,9 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
   };
 
   const handleSave = async () => {
+    if (!auth.token) return;
     try {
-      const updated = await updateNote(note._id, { content: editContent });
-      // Update central store with the new note data
+      const updated = await updateNote(note._id, { content: editContent }, auth.token);
       dispatch({ type: 'UPDATE_NOTE', payload: updated });
       setIsEditing(false);
       setNotification('Note updated');
@@ -39,14 +43,13 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
   };
 
   const handleCancel = () => {
-    setEditContent(note.content); // revert to original text
+    setEditContent(note.content); 
     setIsEditing(false);
   };
 
   return (
     <div className="note" data-testid={note._id}>
       <h2>{note.title}</h2>
-      {/* Fallback to 'Anonymous' if author is null */}
       <small>By {note.author ? note.author.name : 'Anonymous'}</small>
       <br />
       
@@ -64,8 +67,13 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
         <>
           {note.content}
           <br />
-          <button data-testid={`delete-${note._id}`} onClick={handleDelete}>Delete</button>
-          <button data-testid={`edit-${note._id}`} onClick={() => setIsEditing(true)}>Edit</button>
+          {/* hw3: render buttons conditionally based on isOwner */}
+          {isOwner && (
+            <>
+              <button data-testid={`delete-${note._id}`} onClick={handleDelete}>Delete</button>
+              <button data-testid={`edit-${note._id}`} onClick={() => setIsEditing(true)}>Edit</button>
+            </>
+          )}
         </>
       )}
     </div>
