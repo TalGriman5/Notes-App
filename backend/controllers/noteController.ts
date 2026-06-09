@@ -39,7 +39,12 @@ export const getNoteByIndex = async (req: Request, res: Response) => {
 // POST /notes
 export const createNote = async (req: Request, res: Response) => {
   // attach the user ID from the token to the note before saving
-  const noteData = { ...req.body, user: req.user?.id };
+  const noteData = { 
+    ...req.body,
+    title: req.body.title || "New Note",
+    user: req.user?.id 
+  } as any;
+  
   const newNote = await noteService.createNote(noteData);
   res.status(201).json(newNote); 
 };

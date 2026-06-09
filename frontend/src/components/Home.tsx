@@ -1,10 +1,10 @@
 import { useContext, useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom';
-import { completeAi, createNote, fetchNotes } from '../api/notesApi';
-import { AuthContext } from '../contexts/AuthContext';
-import { NoteContext } from '../contexts/NoteContext';
+import { createNote, fetchNotes, completeAi } from '../api/notesApi';
 import NoteItem from './NoteItem';
 import Pagination from './Pagination';
+import { NoteContext } from '../contexts/NoteContext';
+import { AuthContext } from '../contexts/AuthContext';
 
 const POSTS_PER_PAGE = 10;
 
@@ -16,56 +16,62 @@ function Home() {
 
   const [notification, setNotification] = useState('Notification area');
   
-  // Note creation states
   const [isAdding, setIsAdding] = useState(false);
   const [newNoteContent, setNewNoteContent] = useState('');
   
-  //  AI feature states
   const [showAiPrompt, setShowAiPrompt] = useState(false);
   const [aiPrompt, setAiPrompt] = useState('');
 
   // Caching logic
   useEffect(() => {
     const loadData = async () => {
-      // 1. If current page is in cache, load it immediately
+      // Save the total pages in a local variable to avoid waiting for React's next render cycle
+      let currentTotalPages = totalPages; 
+
       if (cache[currentPage]) {
         dispatch({ type: 'SET_NOTES', payload: { page: currentPage, notes: cache[currentPage] } });
       } else {
-        // Otherwise fetch from server
         const { notes: fetchedNotes, totalCount } = await fetchNotes(currentPage);
         dispatch({ type: 'SET_NOTES', payload: { page: currentPage, notes: fetchedNotes } });
         if (totalCount) {
-          dispatch({ type: 'SET_TOTAL_PAGES', payload: Math.ceil(Number(totalCount) / POSTS_PER_PAGE) });
+          // Immediately update our local variable so the prefetch logic below works on the first load
+          currentTotalPages = Math.ceil(Number(totalCount) / POSTS_PER_PAGE);
+          dispatch({ type: 'SET_TOTAL_PAGES', payload: currentTotalPages });
         }
       }
 
-      // 2. Background pre-fetch minimal pages (2 backward, 2 forward)
+      // Prefetching logic: safely fetches pages within a window of [-2, +2]
       const pagesToPrefetch = [currentPage - 2, currentPage - 1, currentPage + 1, currentPage + 2];
       for (const p of pagesToPrefetch) {
-        if (p > 0 && p <= totalPages && !cache[p]) {
+        if (p > 0 && p <= currentTotalPages && !cache[p]) {
           fetchNotes(p).then(({ notes: preNotes }) => {
             dispatch({ type: 'SET_NOTES', payload: { page: p, notes: preNotes } });
           }).catch(() => {});
         }
       }
     };
+    
     loadData();
-  }, [currentPage, cache, totalPages, dispatch]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentPage]);
 
   const handlePageChange = (newPage: number) => {
     dispatch({ type: 'SET_CURRENT_PAGE', payload: newPage });
   };
 
   const handleSaveNewNote = async () => {
-    if (!newNoteContent.trim() || !auth.token || !auth.username) return;
+    if (!newNoteContent.trim() || !auth.token || !auth.name || !auth.email) return;
     try {
-      await createNote(newNoteContent, auth.token, auth.name!, auth.email!);
+      const createdNote = await createNote(newNoteContent, auth.token, auth.name, auth.email);
       
+      dispatch({ type: 'ADD_NOTE', payload: createdNote });
       const { notes: updatedNotes, totalCount } = await fetchNotes(currentPage);
       dispatch({ type: 'SET_NOTES', payload: { page: currentPage, notes: updatedNotes } });
+      
       if (totalCount) {
         dispatch({ type: 'SET_TOTAL_PAGES', payload: Math.ceil(Number(totalCount) / POSTS_PER_PAGE) });
       }
+      
       setNotification('Added a new note');
       setIsAdding(false);
       setNewNoteContent('');
@@ -75,13 +81,11 @@ function Home() {
     }
   };
 
-  //  handle AI Generate button click
   const handleAiSubmit = async () => {
     if (!aiPrompt.trim() || !auth.token) return;
     try {
       setNotification('AI is thinking...');
       const response = await completeAi(aiPrompt, auth.token);
-      // Append the text from Ollama to the existing content
       setNewNoteContent((prev) => prev + (prev ? '\n\n' : '') + response.text);
       setNotification('AI draft complete');
       setAiPrompt('');
@@ -91,7 +95,7 @@ function Home() {
       setNotification('Failed to generate AI response');
     }
   };
-
+console.log("My cache is:", cache);
   return (
     <>
       <div className="notification">{notification}</div>
@@ -122,11 +126,9 @@ function Home() {
                   rows={4}
                   cols={40}
                 />
-                {/*  AI Assistant Button */}
                 <button data-testid="help_me_write" onClick={() => setShowAiPrompt(!showAiPrompt)}>★</button>
               </div>
 
-              {/*  AI Prompt Input Area */}
               {showAiPrompt && (
                 <div style={{ display: 'flex', gap: '5px', marginTop: '10px' }}>
                   <input 
