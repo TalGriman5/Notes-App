@@ -1,17 +1,22 @@
 import { useContext, useState } from 'react';
 import { deleteNote, updateNote } from '../api/notesApi';
-import { AuthContext } from '../contexts/AuthContext'; //  import auth context
+import { AuthContext } from '../contexts/AuthContext';
 import type { Note } from '../contexts/NoteContext';
 import { NoteContext } from '../contexts/NoteContext';
+
+// import our new sanitizer function
+import { sanitizeHtml } from './sanitizer';
 
 interface NoteItemProps {
   note: Note;
   setNotification: (msg: string) => void;
+  // get the toggle status from the Home component
+  isSanitizerOn: boolean; 
 }
 
-export default function NoteItem({ note, setNotification }: NoteItemProps) {
+export default function NoteItem({ note, setNotification, isSanitizerOn }: NoteItemProps) {
   const { dispatch } = useContext(NoteContext);
-  const { auth } = useContext(AuthContext); // get the current logged-in user
+  const { auth } = useContext(AuthContext); 
   
   const [isEditing, setIsEditing] = useState(false);
   const [editContent, setEditContent] = useState(note.content);
@@ -22,7 +27,7 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
   const handleDelete = async () => {
     if (!auth.token) return;
     try {
-      await deleteNote(note._id, auth.token); // pass token to api
+      await deleteNote(note._id, auth.token); 
       dispatch({ type: 'DELETE_NOTE', payload: note._id });
       setNotification('Note deleted');
     } catch (error) {
@@ -47,6 +52,9 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
     setIsEditing(false);
   };
 
+  // the main logic: sanitize if ON, otherwise show the raw dangerous content
+  const displayContent = isSanitizerOn ? sanitizeHtml(note.content) : note.content;
+
   return (
     <div className="note" data-testid={note._id}>
       <h2>{note.title}</h2>
@@ -65,9 +73,10 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
         </>
       ) : (
         <>
-          <div data-testid="note_body" dangerouslySetInnerHTML={{ __html: note.content }} />
+          {/* inject the final content here instead of the raw note.content */}
+          <div data-testid="note_body" dangerouslySetInnerHTML={{ __html: displayContent }} />
           <br />
-          {/*  render buttons conditionally based on isOwner */}
+          {/* render buttons conditionally based on isOwner */}
           {isOwner && (
             <>
               <button data-testid={`delete-${note._id}`} onClick={handleDelete}>Delete</button>

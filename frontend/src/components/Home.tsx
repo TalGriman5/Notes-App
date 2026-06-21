@@ -1,10 +1,10 @@
 import { useContext, useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom';
-import { createNote, fetchNotes, completeAi } from '../api/notesApi';
+import { completeAi, createNote, fetchNotes } from '../api/notesApi';
+import { AuthContext } from '../contexts/AuthContext';
+import { NoteContext } from '../contexts/NoteContext';
 import NoteItem from './NoteItem';
 import Pagination from './Pagination';
-import { NoteContext } from '../contexts/NoteContext';
-import { AuthContext } from '../contexts/AuthContext';
 
 const POSTS_PER_PAGE = 10;
 
@@ -21,6 +21,8 @@ function Home() {
   
   const [showAiPrompt, setShowAiPrompt] = useState(false);
   const [aiPrompt, setAiPrompt] = useState('');
+
+  const [isSanitizerOn, setIsSanitizerOn] = useState(true);
 
   // Caching logic
   useEffect(() => {
@@ -100,7 +102,14 @@ function Home() {
     <>
       <div className="notification">{notification}</div>
       <h1>My Notes App</h1>
-
+      <div style={{ textAlign: 'center', marginBottom: '10px' }}>
+        <button 
+          data-testid="sanitizer_toggle" 
+          onClick={() => setIsSanitizerOn(!isSanitizerOn)}
+        >
+          Sanitizer: {isSanitizerOn ? 'ON' : 'OFF'}
+        </button>
+      </div>
       <div style={{ marginBottom: '20px', textAlign: 'center' }}>
         {!auth.token ? (
           <>
@@ -152,7 +161,12 @@ function Home() {
       )}
 
       {notes.map((note) => (
-        <NoteItem key={note._id} note={note} setNotification={setNotification} />
+          <NoteItem 
+      key={note._id} 
+      note={note} 
+      setNotification={setNotification} 
+      isSanitizerOn={isSanitizerOn} 
+    />
       ))}
 
       <Pagination currentPage={currentPage} totalPages={totalPages} onPageChange={handlePageChange} />
