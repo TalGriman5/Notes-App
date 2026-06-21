@@ -65,7 +65,7 @@ export default function NoteItem({ note, setNotification }: NoteItemProps) {
         </>
       ) : (
         <>
-          {note.content}
+          <div data-testid="note_body" dangerouslySetInnerHTML={{ __html: note.content }} />
           <br />
           {/*  render buttons conditionally based on isOwner */}
           {isOwner && (
