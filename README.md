@@ -41,18 +41,21 @@ In this final version (HW4), we transformed the app to support Rich-Text HTML no
 cd backend
 npm install
 npm run dev
+```
 
 ### 2. Start the Frontend App (Terminal 2)
 ```bash
 cd frontend
 npm install
 npm run dev
+```
 
 ### 3. Start the Attacker Server (Terminal 3)
 This server is required to test the XSS keylogger vulnerability.
 ```bash
 # From the root directory of the repository
 node attacker_server.js
+```
 
 
 ## 🧪 Running Tests
@@ -63,9 +66,11 @@ Ensure all 3 terminals (Backend, Frontend, and Attacker Server) are running, as 
 ```bash
 cd frontend
 npm run test
+```
 
 ### Backend Tests (Jest)
 The backend tests cover CRUD operations, User Authentication, and AI completion endpoints. No new backend endpoints were added in HW4.
 ```bash
 cd backend
 npm run test
+```
