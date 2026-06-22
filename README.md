@@ -41,3 +41,31 @@ In this final version (HW4), we transformed the app to support Rich-Text HTML no
 cd backend
 npm install
 npm run dev
+
+### 2. Start the Frontend App (Terminal 2)
+```bash
+cd frontend
+npm install
+npm run dev
+
+### 3. Start the Attacker Server (Terminal 3)
+This server is required to test the XSS keylogger vulnerability.
+```bash
+# From the root directory of the repository
+node attacker_server.js
+
+
+## 🧪 Running Tests
+### Frontend End-to-End & Security Tests (Playwright)
+The Playwright tests now cover HW3 flows (Auth, AI) as well as the new HW4 Security flows (Rich-text rendering, testing the XSS attack when the sanitizer is OFF, and verifying the defense when the sanitizer is ON).
+
+Ensure all 3 terminals (Backend, Frontend, and Attacker Server) are running, as well as Ollama, then open a 4th terminal:
+```bash
+cd frontend
+npm run test
+
+### Backend Tests (Jest)
+The backend tests cover CRUD operations, User Authentication, and AI completion endpoints. No new backend endpoints were added in HW4.
+```bash
+cd backend
+npm run test
