@@ -34,7 +34,7 @@ In this final version (HW4), we transformed the app to support Rich-Text HTML no
 
 1. **Environment Variables:** Create a `.env` file inside the `backend` folder with your MongoDB connection string (e.g., `MONGODB_CONNECTION_URL=mongodb+srv://...`).
 2. **Local AI Setup:** * Install Ollama and pull the required model: `ollama pull qwen2.5:3b`
-   * Ensure Ollama is running locally on `http://localhost:11434`.
+   * Ensure Ollama is running locally on `http://127.0.0.1:11434`.
 
 ### 1. Start the Backend Server (Terminal 1)
 ```bash

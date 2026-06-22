@@ -10,7 +10,7 @@ async function globalSetup() {
   for (let i = 0; i < 40; i++) { 
     try {
       const results = await Promise.all(
-        ports.map(port => requestContext.get(`http://localhost:${port}`))
+        ports.map(port => requestContext.get(`http://127.0.0.1:${port}`))
       );
       
       if (results.every(res => res.status() < 500)) {

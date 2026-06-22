@@ -21,7 +21,7 @@ export async function runAgent({ prompt }: { prompt: string }): Promise<{ text: 
   const messages: any[] = [{ role: 'user', content: prompt }];
   
   // graceful fallback to local defaults if env variables are missing
-  const ollamaUrl = process.env.OLLAMA_URL || 'http://localhost:11434';
+  const ollamaUrl = process.env.OLLAMA_URL || 'http://127.0.0.1:11434';
   const aiModel = process.env.AI_MODEL || 'qwen2.5:3b';
 
   for (let i = 0; i < MAX_ROUND_TRIPS; i++) {
@@ -65,7 +65,7 @@ export async function runAgent({ prompt }: { prompt: string }): Promise<{ text: 
         : call.function.arguments;
       
       // call our own filter endpoint
-      const filterRes = await fetch(`http://localhost:3001/notes/filter?query=${encodeURIComponent(args.query)}`);
+      const filterRes = await fetch(`http://127.0.0.1:3001/notes/filter?query=${encodeURIComponent(args.query)}`);
       const filterText = await filterRes.text();
       
       // push result back as a tool message

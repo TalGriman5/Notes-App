@@ -1,8 +1,8 @@
 import axios from 'axios';
 import type { Note } from '../contexts/NoteContext';
 
-const BASE_URL = 'http://localhost:3001/notes';
-const AUTH_URL = 'http://localhost:3001';
+const BASE_URL = 'http://127.0.0.1:3001/notes';
+const AUTH_URL = 'http://127.0.0.1:3001';
 
 // helper to attach the token to protected requests
 const getAuthHeaders = (token: string) => ({
