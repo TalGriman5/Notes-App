@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const CLIENT_URL = 'http://127.0.0.1:3000'; 
+const CLIENT_URL = 'http://localhost:3000'; 
 
 // Configurations for HW4 
 // Path to the log file 
