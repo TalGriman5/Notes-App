@@ -1,64 +1,43 @@
-# Notes App 📝 - HW3
+# Notes App 📝 - HW4 (Security & XSS)
 
-This is a full-stack application built for the Web Development course assignment. It allows users to view and manage notes, utilizing a React frontend and an Express backend connected to a MongoDB database. 
+This is a full-stack application built for the Web Development course assignment. It allows users to view and manage notes, utilizing a React frontend and an Express backend connected to a MongoDB database.
 
-In this advanced version (HW3), we introduced user authentication, frontend caching for optimized performance, and a custom Notes-based AI Assistant powered by a local LLM.
+In this final version (HW4), we transformed the app to support Rich-Text HTML notes, successfully demonstrated a Cross-Site Scripting (XSS) vulnerability with a custom Keylogger, and implemented a robust HTML Sanitizer to defend against it. This builds upon the user authentication, caching, and local LLM AI Assistant introduced in HW3.
 
-## 🚀 New Features in HW3
+## 🚀 New Features in HW4
 
-* **User Authentication & Authorization:** Users can register and log in using securely hashed passwords (Bcrypt) and JSON Web Tokens (JWT). 
-* **Role-Based Permissions:** Guests have read-only access to notes. Logged-in users can create new notes and have exclusive permissions to edit or delete their own notes.
-* **Smart Caching:** Implemented a frontend caching mechanism that pre-fetches and stores up to 5 pages of notes, drastically reducing database pressure and minimizing user waiting time during pagination.
-* **Notes-Based AI Assistant:** Integrated a local LLM agent that assists users in drafting notes. The agent uses "tool calling" (`filter_notes`) to search the existing MongoDB database and grounds its responses in the app's actual data.
+* **Rich-Text Notes:** Note content is now rendered as HTML using React's `dangerouslySetInnerHTML`, allowing users to format their notes with tags like `<b>`, `<i>`, etc.
+* **XSS Vulnerability & Keylogger:** Demonstrated a Stored XSS attack by injecting a malicious payload (using DOM event handlers) into a note. When rendered, the payload installs a global keydown listener on the victim's browser.
+* **Attacker Server:** A standalone Node.js process running on port 4000 that listens for cross-origin POST requests from the keylogger payload and stealthily records all intercepted keystrokes into a `keylog.txt` file.
+* **HTML Sanitizer (Defense):** A custom, pure-function sanitizer that intercepts raw HTML before rendering. It safely drops dangerous tags (like `<script>`), removes event-handler attributes (like `onerror`), and blocks executable URL schemes.
+* **Interactive UI Toggle:** Added a toggle button on the homepage (`Sanitizer: ON / OFF`) to demonstrate the attack live. When OFF, the keylogger successfully steals keystrokes; when ON, the payload is neutralized.
+
+## ✨ Carried Over from HW3
+
+* **User Authentication:** Secure registration and login using Bcrypt and JSON Web Tokens (JWT).
+* **Role-Based Permissions:** Read-only access for guests; exclusive edit/delete permissions for note owners.
+* **Smart Caching:** Frontend caching mechanism that pre-fetches pages to optimize pagination performance.
+* **Notes-Based AI Assistant:** A local LLM agent (Ollama) that helps users draft notes by querying the existing MongoDB database.
 
 ## 🛠️ Technologies Used
 
 * **Frontend:** React, TypeScript, Vite
 * **Backend:** Node.js, Express, TypeScript, MongoDB (Mongoose)
+* **Security Demo:** Custom Node HTTP server (Attacker), DOMPurify concepts (Sanitizer)
 * **Authentication:** Bcrypt, JSON Web Token (JWT)
 * **AI Engine:** Ollama (Local LLM runtime running the `qwen2.5:3b` model)
-* **Testing:** Playwright (Frontend E2E), Jest & Supertest (Backend)
-
-## 📁 Project Structure
-
-The repository is divided into two main folders:
-* `/frontend` - Contains the React application, caching logic, AI UI components, and Playwright tests.
-* `/backend` - Contains the Express server, MongoDB schemas (Users & Notes), AI agent loop services, routing, and Jest tests.
+* **Testing:** Playwright (Frontend E2E & XSS Validation), Jest & Supertest (Backend)
 
 ## ⚙️ How to Run the Project
 
 ### Prerequisites
+
 1. **Environment Variables:** Create a `.env` file inside the `backend` folder with your MongoDB connection string (e.g., `MONGODB_CONNECTION_URL=mongodb+srv://...`).
-2. **Local AI Setup:** * Install [Ollama](https://ollama.com/download).
-   * Pull the required model by running: `ollama pull qwen2.5:3b`
+2. **Local AI Setup:** * Install Ollama and pull the required model: `ollama pull qwen2.5:3b`
    * Ensure Ollama is running locally on `http://localhost:11434`.
 
-### Start the Backend Server (Terminal 1)
+### 1. Start the Backend Server (Terminal 1)
 ```bash
 cd backend
 npm install
 npm run dev
-```
-
-### Start the Frontend App (Terminal 2)
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-## 🧪 Running Tests
-
-### Backend Tests (Jest)
-The backend tests cover CRUD operations, User Authentication, Note Filtering, and the AI completion endpoints. They run the server automatically.
-```bash
-cd backend
-npm run test
-```
-
-### Frontend End-to-End Tests (Playwright)
-To run the Playwright tests (which include the full AI Assistant flow and user authentication steps), make sure **both the backend and frontend servers are running**, as well as **Ollama**. Then, open a 3rd terminal:
-```bash
-cd frontend
-npm run test
-```
