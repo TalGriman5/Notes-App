@@ -1,75 +1,94 @@
-# Notes App 📝 - HW4 (Security & XSS)
+# Notes App 📝
 
-This is a full-stack application built for the Web Development course assignment. It allows users to view and manage notes, utilizing a React frontend and an Express backend connected to a MongoDB database.
+A full-stack notes application built end-to-end with **React**, **TypeScript**, **Vite**, **Node.js**, **Express**, and **MongoDB (Mongoose)**. It combines note management, authentication and role-based access, a local LLM-powered writing assistant, and an interactive security module demonstrating Stored XSS and HTML sanitization.
 
-In this final version (HW4), we transformed the app to support Rich-Text HTML notes, successfully demonstrated a Cross-Site Scripting (XSS) vulnerability with a custom Keylogger, and implemented a robust HTML Sanitizer to defend against it. This builds upon the user authentication, caching, and local LLM AI Assistant introduced in HW3.
+---
 
-## 🚀 New Features in HW4
+## Overview
 
-* **Rich-Text Notes:** Note content is now rendered as HTML using React's `dangerouslySetInnerHTML`, allowing users to format their notes with tags like `<b>`, `<i>`, etc.
-* **XSS Vulnerability & Keylogger:** Demonstrated a Stored XSS attack by injecting a malicious payload (using DOM event handlers) into a note. When rendered, the payload installs a global keydown listener on the victim's browser.
-* **Attacker Server:** A standalone Node.js process running on port 4000 that listens for cross-origin POST requests from the keylogger payload and stealthily records all intercepted keystrokes into a `keylog.txt` file.
-* **HTML Sanitizer (Defense):** A custom, pure-function sanitizer that intercepts raw HTML before rendering. It safely drops dangerous tags (like `<script>`), removes event-handler attributes (like `onerror`), and blocks executable URL schemes.
-* **Interactive UI Toggle:** Added a toggle button on the homepage (`Sanitizer: ON / OFF`) to demonstrate the attack live. When OFF, the keylogger successfully steals keystrokes; when ON, the payload is neutralized.
+The application enables users to create, read, update, and delete notes while supporting rich-text formatting, pagination caching, AI-assisted drafting via a local Ollama model, and live toggling of an HTML sanitizer to inspect and mitigate cross-site scripting (XSS) attacks.
 
-## ✨ Carried Over from HW3
+---
 
-* **User Authentication:** Secure registration and login using Bcrypt and JSON Web Tokens (JWT).
-* **Role-Based Permissions:** Read-only access for guests; exclusive edit/delete permissions for note owners.
-* **Smart Caching:** Frontend caching mechanism that pre-fetches pages to optimize pagination performance.
-* **Notes-Based AI Assistant:** A local LLM agent (Ollama) that helps users draft notes by querying the existing MongoDB database.
+## Key Features & Architecture
 
-## 🛠️ Technologies Used
+### Core Application & AI
+- **Authentication & Authorization:** User registration and login secured with Bcrypt password hashing and JSON Web Tokens (JWT), paired with role-based permissions (read-only access for guests; edit and delete restricted to note owners).
+- **Pagination & Client Caching:** Frontend caching mechanism that pre-fetches pages to improve navigation and pagination responsiveness.
+- **Notes-Based AI Assistant:** Integrates a local LLM runtime (Ollama running `qwen2.5:3b`) that queries existing notes in MongoDB to help users draft content.
 
-* **Frontend:** React, TypeScript, Vite
-* **Backend:** Node.js, Express, TypeScript, MongoDB (Mongoose)
-* **Security Demo:** Custom Node HTTP server (Attacker), DOMPurify concepts (Sanitizer)
-* **Authentication:** Bcrypt, JSON Web Token (JWT)
-* **AI Engine:** Ollama (Local LLM runtime running the `qwen2.5:3b` model)
-* **Testing:** Playwright (Frontend E2E & XSS Validation), Jest & Supertest (Backend)
+### Rich-Text & Interactive Security Lab
+- **Rich-Text Notes:** Renders formatted note content in the UI (`<b>`, `<i>`, and other HTML tags).
+- **Stored XSS & Keylogger Demo:** Demonstrates a stored XSS scenario using DOM event handlers that attach a `keydown` listener in the browser and send captured keystrokes to a standalone Node.js collector server (`attacker_server.js` on port `4000`, writing to `keylog.txt`).
+- **HTML Sanitizer:** A pure-function sanitizer that filters raw HTML before rendering by stripping risky tags (such as `<script>`), removing event-handler attributes (such as `onerror`), and blocking executable URL schemes.
+- **Live Sanitizer Toggle:** Includes a UI switch (`Sanitizer: ON / OFF`) on the main view to compare vulnerable rendering against sanitized rendering.
 
-## ⚙️ How to Run the Project
+---
+
+## Project Structure
+
+```text
+.
+├── attacker_server.js
+├── backend/
+├── frontend/
+└── README.md
+```
+
+---
+
+## Tech Stack
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Node.js, Express, TypeScript, MongoDB, Mongoose
+- **AI Runtime:** Ollama (`qwen2.5:3b`)
+- **Security:** JWT, Bcrypt, Custom HTML Sanitizer
+- **Testing:** Playwright (E2E & security flows), Jest & Supertest (Backend & API)
+
+---
+
+## Running the Project
 
 ### Prerequisites
+1. **Environment Variables:** Create a `.env` file inside `backend/` with your MongoDB connection string (for example, `MONGODB_CONNECTION_URL=mongodb+srv://...`).
+2. **Local AI (Ollama):** Install Ollama, start the service locally on `http://127.0.0.1:11434`, and pull the model:
+   ```bash
+   ollama pull qwen2.5:3b
+   ```
 
-1. **Environment Variables:** Create a `.env` file inside the `backend` folder with your MongoDB connection string (e.g., `MONGODB_CONNECTION_URL=mongodb+srv://...`).
-2. **Local AI Setup:** * Install Ollama and pull the required model: `ollama pull qwen2.5:3b`
-   * Ensure Ollama is running locally on `http://127.0.0.1:11434`.
+### Start Services
 
-### 1. Start the Backend Server (Terminal 1)
+**Backend Server:**
 ```bash
 cd backend
 npm install
 npm run dev
 ```
 
-### 2. Start the Frontend App (Terminal 2)
+**Frontend App:**
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-### 3. Start the Attacker Server (Terminal 3)
-This server is required to test the XSS keylogger vulnerability.
+**XSS Collector Server (optional, for testing the keylogger demo):**
 ```bash
-# From the root directory of the repository
 node attacker_server.js
 ```
 
+---
 
-## 🧪 Running Tests
-### Frontend End-to-End & Security Tests (Playwright)
-The Playwright tests now cover HW3 flows (Auth, AI) as well as the new HW4 Security flows (Rich-text rendering, testing the XSS attack when the sanitizer is OFF, and verifying the defense when the sanitizer is ON).
+## Running Tests
 
-Ensure all 3 terminals (Backend, Frontend, and Attacker Server) are running, as well as Ollama, then open a 4th terminal:
+### End-to-End & Security Tests (Playwright)
+With the backend, frontend, Ollama, and (if testing the keylogger flow) `attacker_server.js` running:
 ```bash
 cd frontend
 npm run test
 ```
 
 ### Backend Tests (Jest)
-The backend tests cover CRUD operations, User Authentication, and AI completion endpoints. No new backend endpoints were added in HW4.
 ```bash
 cd backend
 npm run test
